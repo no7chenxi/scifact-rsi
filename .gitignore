@@ -1,0 +1,9 @@
+run/
+cache/
+*usage.jsonl
+*.pipe
+.env*
+*.key
+__pycache__/
+*.pyc
+.DS_Store
