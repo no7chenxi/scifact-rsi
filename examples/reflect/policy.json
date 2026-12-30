@@ -1,0 +1,295 @@
+{
+  "base": {
+    "n": 45,
+    "macro": 0.7479027370846167,
+    "evidence": 0.4,
+    "joint": 0.5625,
+    "false": 0.4666666666666667,
+    "abstain": 0.0,
+    "false_n": 7,
+    "abstain_n": 0,
+    "nei_n": 15,
+    "available_n": 22,
+    "errors": {
+      "correct": 26,
+      "unsupported": 7,
+      "retrieval_miss": 8,
+      "incomplete": 3,
+      "wrong_doc": 1
+    },
+    "joint_n": 18,
+    "gold_n": 31,
+    "pred_n": 33
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "feedback_ids": [
+        863,
+        425,
+        751,
+        403,
+        1115,
+        568,
+        26,
+        43,
+        861,
+        856,
+        1004,
+        1073
+      ],
+      "errors": [
+        "incomplete",
+        "unsupported",
+        "unsupported",
+        "retrieval_miss"
+      ],
+      "before": {},
+      "diagnosis": {
+        "diagnosis": "Claims overreach or invert the cited text: a general mechanism is asserted from a narrow study, a prevalence figure is replaced by an unrelated statistic, a qualitative infection finding is turned into a quantitative susceptibility claim, and a chemoprevention statement is flipped into a treatment-inefficacy claim.",
+        "lessons": [
+          "Check that the claim's scope, quantity, and direction match the cited sentence exactly; do not infer percentages, populations, or outcomes the text does not state.",
+          "When the cited text only describes a possibility or a different endpoint, mark the claim as unsupported rather than contradicting it; reserve contradiction for text that directly opposes the claim."
+        ]
+      },
+      "proposal": {
+        "procedure": "Before writing, pick the single sentence that most directly supports the claim, then verify that the claim's scope, quantity, and direction match that sentence exactly. If the text only describes a possibility or a different endpoint, mark the claim unsupported rather than contradicted; reserve contradiction for text that directly opposes it. Do not infer percentages, populations, or outcomes the text does not state.",
+        "memory": [
+          "Check that the claim's scope, quantity, and direction match the cited sentence exactly; do not infer percentages, populations, or outcomes the text does not state.",
+          "When the cited text only describes a possibility or a different endpoint, mark the claim as unsupported rather than contradicting it; reserve contradiction for text that directly opposes the claim."
+        ]
+      },
+      "score": {
+        "n": 45,
+        "macro": 0.7470258136924803,
+        "evidence": 0.4,
+        "joint": 0.5625,
+        "false": 0.4666666666666667,
+        "abstain": 0.0,
+        "false_n": 7,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 26,
+          "unsupported": 7,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 33
+      },
+      "reasons": [
+        "联合 F1 未严格提高"
+      ],
+      "accepted": false,
+      "retained": {
+        "n": 45,
+        "macro": 0.7479027370846167,
+        "evidence": 0.4,
+        "joint": 0.5625,
+        "false": 0.4666666666666667,
+        "abstain": 0.0,
+        "false_n": 7,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 26,
+          "unsupported": 7,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 33
+      },
+      "after": {}
+    },
+    {
+      "round": 2,
+      "feedback_ids": [
+        93,
+        315,
+        241,
+        704,
+        334,
+        244,
+        469,
+        698,
+        308,
+        1261,
+        1126,
+        772
+      ],
+      "errors": [
+        "retrieval_miss",
+        "unsupported",
+        "retrieval_miss",
+        "unsupported",
+        "retrieval_miss",
+        "unsupported",
+        "incomplete",
+        "polarity"
+      ],
+      "before": {},
+      "diagnosis": {
+        "diagnosis": "Claims are often judged from loosely related cited sentences: polarity is reversed, causal or mechanistic links are inferred from association-only text, and missing evidence is treated as contradiction rather than neutral.",
+        "lessons": [
+          "Check the cited sentence for the exact direction of effect and the exact entity; do not infer a causal or mechanistic claim from an association-only statement.",
+          "If the cited text does not address the claim's key link, mark it as not enough information rather than support or contradiction; do not treat absent evidence as refutation."
+        ]
+      },
+      "proposal": {
+        "procedure": "Before writing, select the single cited sentence that most directly addresses the claim's key link, then check that its direction of effect, entity, scope, and quantity match the claim exactly. If that sentence supports the link, cite it; if it directly opposes the claim, mark contradiction; if it only shows association, possibility, or a different endpoint, mark not enough information rather than support or contradiction. Do not infer causal or mechanistic links the sentence does not state.",
+        "memory": [
+          "Judge support from the most directly relevant sentence, not from loosely related text; verify direction and entity before accepting.",
+          "Treat missing or indirect evidence as not enough information, not as contradiction; reserve contradiction for text that directly opposes the claim."
+        ]
+      },
+      "score": {
+        "n": 45,
+        "macro": 0.6636200716845878,
+        "evidence": 0.3870967741935484,
+        "joint": 0.5373134328358209,
+        "false": 0.6666666666666666,
+        "abstain": 0.0,
+        "false_n": 10,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "unsupported": 10,
+          "retrieval_miss": 8,
+          "correct": 23,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 36
+      },
+      "reasons": [
+        "无依据断言增加",
+        "联合 F1 未严格提高"
+      ],
+      "accepted": false,
+      "retained": {
+        "n": 45,
+        "macro": 0.7479027370846167,
+        "evidence": 0.4,
+        "joint": 0.5625,
+        "false": 0.4666666666666667,
+        "abstain": 0.0,
+        "false_n": 7,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 26,
+          "unsupported": 7,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 33
+      },
+      "after": {}
+    },
+    {
+      "round": 3,
+      "feedback_ids": [
+        1053,
+        161,
+        1118,
+        1257,
+        965,
+        749,
+        591,
+        1138,
+        122,
+        203,
+        1065,
+        499
+      ],
+      "errors": [
+        "unsupported",
+        "retrieval_miss",
+        "retrieval_miss",
+        "retrieval_miss",
+        "retrieval_miss"
+      ],
+      "before": {},
+      "diagnosis": {
+        "diagnosis": "Cited passages often fail to entail the claim: they mention related entities or mechanisms without stating the claimed relationship, and some predictions are made with no supporting citation at all.",
+        "lessons": [
+          "Before marking a claim supported, verify that the cited text explicitly states the claimed relationship, not merely related terms or background; if the link is only implied, treat it as unsupported.",
+          "Do not assign a support or contradiction label when no citation is provided; missing evidence should be distinguished from an incorrect judgment."
+        ]
+      },
+      "proposal": {
+        "procedure": "Before writing, select the single cited sentence that most directly addresses the claim's key link, then check that its entity, direction, scope, and quantity match the claim exactly. If that sentence explicitly states the claimed relationship, cite it; if it directly opposes the claim, mark contradiction; if it only shows association, possibility, or a different endpoint, mark not enough information. If no citation is provided, do not assign a support or contradiction label; treat the claim as unsupported rather than inferring a link the text does not state.",
+        "memory": [
+          "Judge support from the most directly relevant sentence, not from loosely related text; verify direction and entity before accepting.",
+          "Missing or indirect evidence is not contradiction; reserve contradiction for text that directly opposes the claim."
+        ]
+      },
+      "score": {
+        "n": 45,
+        "macro": 0.7206636500754148,
+        "evidence": 0.3956043956043956,
+        "joint": 0.5538461538461539,
+        "false": 0.5333333333333333,
+        "abstain": 0.0,
+        "false_n": 8,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 25,
+          "unsupported": 8,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 34
+      },
+      "reasons": [
+        "无依据断言增加",
+        "联合 F1 未严格提高"
+      ],
+      "accepted": false,
+      "retained": {
+        "n": 45,
+        "macro": 0.7479027370846167,
+        "evidence": 0.4,
+        "joint": 0.5625,
+        "false": 0.4666666666666667,
+        "abstain": 0.0,
+        "false_n": 7,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 26,
+          "unsupported": 7,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 33
+      },
+      "after": {}
+    }
+  ],
+  "frozen": {}
+}

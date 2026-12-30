@@ -1,0 +1,48 @@
+{
+  "url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+  "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "items_sha256": "44aa646316fcfd5cdcfa8bdfab86d49d1012560a458082de5c2e882a75ec7605",
+  "seed": 20261227,
+  "n_train": 809,
+  "n_dev": 300,
+  "n_docs": 5183,
+  "train_after_excluding_dev_groups": 531,
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75,
+    "top_k": 3
+  },
+  "learn": {
+    "n": 36,
+    "labels": {
+      "SUPPORT": 12,
+      "NEI": 12,
+      "CONTRADICT": 12
+    },
+    "eligible": 24,
+    "hits": 16,
+    "hit_at_3": 0.6666666666666666
+  },
+  "gate": {
+    "n": 45,
+    "labels": {
+      "NEI": 15,
+      "SUPPORT": 15,
+      "CONTRADICT": 15
+    },
+    "eligible": 30,
+    "hits": 22,
+    "hit_at_3": 0.7333333333333333
+  },
+  "eval": {
+    "n": 90,
+    "labels": {
+      "CONTRADICT": 30,
+      "NEI": 30,
+      "SUPPORT": 30
+    },
+    "eligible": 60,
+    "hits": 47,
+    "hit_at_3": 0.7833333333333333
+  }
+}

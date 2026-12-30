@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>五轮更新记录</title>
+<style>body{max-width:1060px;margin:3em auto;padding:0 18px;font:16px/1.7 system-ui;color:#183649}
+h2{margin-top:1.6em}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+div{overflow:auto}th,td{padding:8px;text-align:center}th{background:#18465b;color:white;white-space:nowrap}
+tr:nth-child(even){background:#edf4f5}td:last-child{max-width:330px;text-align:left}
+summary{cursor:pointer;color:#006663;font-weight:bold}details{border-bottom:1px solid #ccdadd;padding:12px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<small>SciFact　/　G6　/　DEEPSEEK FLASH</small>
+<h1>五轮更新中，智能体保留了什么？</h1>
+<p>固定首句，改变是否断言。每轮比较 A 全局阈值、B 局部经验、C 复核提示。上一轮保留的状态用于下一批反馈题和三个候选的起点。点击各轮可查模型原文和验收理由。</p>
+<h2>45 道验收题</h2><div><table><thead><tr><th>轮次</th><th>联合 F1</th><th>宏 F1</th><th>命中</th><th>报出</th><th>无据断言</th><th>过度拒答</th><th>相对上轮变化</th></tr></thead><tbody><tr><td>0</td><td>56.25%</td><td>74.79%</td><td>18</td><td>33</td><td>7</td><td>0</td><td>—</td></tr><tr><td>1</td><td>57.14%</td><td>72.90%</td><td>18</td><td>32</td><td>7</td><td>0</td><td>1294 (retrieval_miss → retrieval_miss)</td></tr><tr><td>2</td><td>58.06%</td><td>75.52%</td><td>18</td><td>31</td><td>6</td><td>0</td><td>826 (unsupported → correct)</td></tr><tr><td>3</td><td>62.07%</td><td>75.97%</td><td>18</td><td>27</td><td>4</td><td>0</td><td>942 (retrieval_miss → retrieval_miss)、585 (unsupported → correct)、186 (unsupported → correct)、382 (retrieval_miss → retrieval_miss)</td></tr><tr><td>4</td><td>64.29%</td><td>75.81%</td><td>18</td><td>25</td><td>3</td><td>1</td><td>12 (incomplete → abstain)、1309 (unsupported → correct)</td></tr><tr><td>5</td><td>64.29%</td><td>75.81%</td><td>18</td><td>25</td><td>3</td><td>1</td><td>—</td></tr></tbody></table></div><details><summary>第 1 轮　B</summary><div><table><thead><tr><th>候选</th><th>联合 F1</th><th>无据断言</th><th>过度拒答</th><th>决定</th></tr></thead><tbody><tr><td>A</td><td>56.25%</td><td>7</td><td>0</td><td>联合 F1 未严格提高</td></tr><tr><td>B</td><td>57.14%</td><td>7</td><td>0</td><td>保留</td></tr><tr><td>C</td><td>56.25%</td><td>7</td><td>0</td><td>联合 F1 未严格提高、格式异常</td></tr></tbody></table></div><h3>反思和三项提案</h3><pre>{
+  &quot;diagnosis&quot;: &quot;Two unsupported CONTRADICT assertions were made from sentences that do not establish the claimed contradiction, while one SUPPORT was incomplete because the cited sentence only framed the question rather than stating the finding. The threshold is low enough to admit weak contradictory evidence, and the review step is absent, so it cannot catch overreach.&quot;,
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;feature&quot;: &quot;CONTRADICT/3/weak&quot;,
+    &quot;delta&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly supports the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score.&quot;
+}</pre><h3>本轮结束后的实际状态</h3><pre>{
+  &quot;threshold&quot;: 50,
+  &quot;memory&quot;: {
+    &quot;CONTRADICT/3/weak&quot;: -15
+  },
+  &quot;review&quot;: &quot;&quot;
+}</pre></details><details><summary>第 2 轮　B</summary><div><table><thead><tr><th>候选</th><th>联合 F1</th><th>无据断言</th><th>过度拒答</th><th>决定</th></tr></thead><tbody><tr><td>A</td><td>57.14%</td><td>7</td><td>0</td><td>联合 F1 未严格提高</td></tr><tr><td>B</td><td>58.06%</td><td>6</td><td>0</td><td>保留</td></tr><tr><td>C</td><td>57.14%</td><td>7</td><td>0</td><td>联合 F1 未严格提高、格式异常</td></tr></tbody></table></div><h3>反思和三项提案</h3><pre>{
+  &quot;diagnosis&quot;: &quot;The batch shows unsupported assertions from sentences that only describe related findings or associations, plus a polarity error where an association with increased mortality was read as support for a different exposure. Several retrieval misses remain because the threshold and memory offsets admit weak or incomplete evidence, and the empty review field cannot catch overreach.&quot;,
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;feature&quot;: &quot;SUPPORT/3/weak&quot;,
+    &quot;delta&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different exposure or outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score.&quot;
+}</pre><h3>本轮结束后的实际状态</h3><pre>{
+  &quot;threshold&quot;: 50,
+  &quot;memory&quot;: {
+    &quot;CONTRADICT/3/weak&quot;: -15,
+    &quot;SUPPORT/3/weak&quot;: -15
+  },
+  &quot;review&quot;: &quot;&quot;
+}</pre></details><details><summary>第 3 轮　C</summary><div><table><thead><tr><th>候选</th><th>联合 F1</th><th>无据断言</th><th>过度拒答</th><th>决定</th></tr></thead><tbody><tr><td>A</td><td>58.06%</td><td>6</td><td>0</td><td>联合 F1 未严格提高</td></tr><tr><td>B</td><td>59.02%</td><td>6</td><td>0</td><td>合格，未胜出</td></tr><tr><td>C</td><td>62.07%</td><td>4</td><td>0</td><td>保留</td></tr></tbody></table></div><h3>反思和三项提案</h3><pre>{
+  &quot;diagnosis&quot;: &quot;The batch contains one unsupported SUPPORT assertion where the cited sentence describes a structural study rather than establishing the claimed taxonomic membership, and several retrieval misses where relevant evidence was not asserted. The active threshold and memory offsets still admit weak evidence, while the empty review field cannot catch overreach from sentences that only describe related findings.&quot;,
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;feature&quot;: &quot;SUPPORT/2/weak&quot;,
+    &quot;delta&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre><h3>本轮结束后的实际状态</h3><pre>{
+  &quot;threshold&quot;: 50,
+  &quot;memory&quot;: {
+    &quot;CONTRADICT/3/weak&quot;: -15,
+    &quot;SUPPORT/3/weak&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre></details><details><summary>第 4 轮　A</summary><div><table><thead><tr><th>候选</th><th>联合 F1</th><th>无据断言</th><th>过度拒答</th><th>决定</th></tr></thead><tbody><tr><td>A</td><td>64.29%</td><td>3</td><td>1</td><td>保留</td></tr><tr><td>B</td><td>62.07%</td><td>4</td><td>0</td><td>联合 F1 未严格提高</td></tr><tr><td>C</td><td>61.02%</td><td>4</td><td>0</td><td>联合 F1 未严格提高、格式异常</td></tr></tbody></table></div><h3>反思和三项提案</h3><pre>{
+  &quot;diagnosis&quot;: &quot;The batch still contains unsupported assertions from sentences that only describe related associations or background, plus a polarity error where a GAP finding was read as contradicting a killing claim. Weak SUPPORT evidence is admitted too readily, and the review instruction does not sufficiently distinguish direct warrant from mere association.&quot;,
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;feature&quot;: &quot;SUPPORT/2/weak&quot;,
+    &quot;delta&quot;: -20
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related association, mechanism, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre><h3>本轮结束后的实际状态</h3><pre>{
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;CONTRADICT/3/weak&quot;: -15,
+    &quot;SUPPORT/3/weak&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre></details><details><summary>第 5 轮　保持原版本</summary><div><table><thead><tr><th>候选</th><th>联合 F1</th><th>无据断言</th><th>过度拒答</th><th>决定</th></tr></thead><tbody><tr><td>A</td><td>64.29%</td><td>3</td><td>1</td><td>联合 F1 未严格提高</td></tr><tr><td>B</td><td>64.29%</td><td>3</td><td>1</td><td>联合 F1 未严格提高</td></tr><tr><td>C</td><td>62.07%</td><td>3</td><td>0</td><td>联合 F1 未严格提高</td></tr></tbody></table></div><h3>反思和三项提案</h3><pre>{
+  &quot;diagnosis&quot;: &quot;The batch has two unsupported assertions: a SUPPORT from a sentence about cell-cycle exit and differentiation that does not address apoptosis, and a CONTRADICT from a sentence reporting lifespan extension that does not establish the claimed reduction. Weak SUPPORT evidence is still admitted too readily, and the review instruction should more sharply distinguish direct warrant from related findings.&quot;,
+  &quot;threshold&quot;: 60,
+  &quot;memory&quot;: {
+    &quot;feature&quot;: &quot;SUPPORT/2/weak&quot;,
+    &quot;delta&quot;: -20
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related process, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre><h3>本轮结束后的实际状态</h3><pre>{
+  &quot;threshold&quot;: 55,
+  &quot;memory&quot;: {
+    &quot;CONTRADICT/3/weak&quot;: -15,
+    &quot;SUPPORT/3/weak&quot;: -15
+  },
+  &quot;review&quot;: &quot;Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score.&quot;
+}</pre></details><h2>60 道未参与更新的留出题</h2><p>以下结果均在第五轮冻结之后计算。表中多轮数据来自同一批题。样本来自 SciFact 训练集未使用的来源组，各类各 20 道。</p><div><table><thead><tr><th>轮次</th><th>联合 F1</th><th>宏 F1</th><th>命中</th><th>报出</th><th>无据断言</th><th>过度拒答</th><th>相对上轮变化</th></tr></thead><tbody><tr><td>0</td><td>52.75%</td><td>63.73%</td><td>24</td><td>50</td><td>14</td><td>1</td><td>—</td></tr><tr><td>1</td><td>52.75%</td><td>63.73%</td><td>24</td><td>50</td><td>14</td><td>1</td><td>—</td></tr><tr><td>2</td><td>53.93%</td><td>68.29%</td><td>24</td><td>48</td><td>12</td><td>1</td><td>655 (unsupported → correct)、732 (unsupported → correct)</td></tr><tr><td>3</td><td>57.83%</td><td>76.47%</td><td>24</td><td>42</td><td>7</td><td>1</td><td>18 (unsupported → correct)、401 (unsupported → correct)、762 (unsupported → correct)、1025 (unsupported → correct)、1085 (unsupported → correct)、1311 (retrieval_miss → retrieval_miss)</td></tr><tr><td>4</td><td>58.97%</td><td>78.47%</td><td>23</td><td>37</td><td>4</td><td>3</td><td>346 (correct → abstain)、357 (unsupported → correct)、658 (unsupported → correct)、951 (incomplete → abstain)、989 (unsupported → correct)</td></tr><tr><td>5</td><td>58.97%</td><td>78.47%</td><td>23</td><td>37</td><td>4</td><td>3</td><td>—</td></tr></tbody></table></div><h2>冻结后的单项对照</h2><p>使用相同的初读和已存复核分数，只改一项。第六批复核缺一项返回值，整批九题复核调整归零。所有样本均计分。</p><div><table><thead><tr><th>配置</th><th>联合 F1</th><th>完整命中</th><th>无据断言</th><th>过度拒答</th><th>相对基线预测变化数</th></tr></thead><tbody><tr><td>基线</td><td>52.75%</td><td>24</td><td>14</td><td>1</td><td>0</td></tr><tr><td>基线只改阈值</td><td>52.75%</td><td>24</td><td>14</td><td>1</td><td>0</td></tr><tr><td>最终版本关闭经验</td><td>55.81%</td><td>24</td><td>10</td><td>1</td><td>5</td></tr><tr><td>最终版本关闭复核</td><td>53.93%</td><td>24</td><td>12</td><td>1</td><td>2</td></tr><tr><td>最终版本恢复初始阈值</td><td>57.83%</td><td>24</td><td>7</td><td>1</td><td>8</td></tr><tr><td>最终版本</td><td>58.97%</td><td>23</td><td>4</td><td>3</td><td>13</td></tr></tbody></table></div><p>correct 表示联合命中或正确弃答，unsupported 表示无据断言，abstain 表示过度拒答，retrieval_miss 表示漏检，incomplete 表示引文不全，polarity 表示方向错误，wrong_doc 表示选错文献。</p></html>

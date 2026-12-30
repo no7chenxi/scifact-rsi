@@ -1,0 +1,933 @@
+{
+  "base": {
+    "n": 45,
+    "macro": 0.7479027370846167,
+    "evidence": 0.4,
+    "joint": 0.5625,
+    "false": 0.4666666666666667,
+    "abstain": 0.0,
+    "false_n": 7,
+    "abstain_n": 0,
+    "nei_n": 15,
+    "available_n": 22,
+    "errors": {
+      "correct": 26,
+      "unsupported": 7,
+      "retrieval_miss": 8,
+      "incomplete": 3,
+      "wrong_doc": 1
+    },
+    "joint_n": 18,
+    "gold_n": 31,
+    "pred_n": 33,
+    "invalid": false
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "before": {
+        "threshold": 50,
+        "memory": {},
+        "review": ""
+      },
+      "feedback_ids": [
+        863,
+        425,
+        751,
+        403,
+        1115,
+        568,
+        26,
+        43,
+        861,
+        856,
+        1004,
+        1073
+      ],
+      "errors": {
+        "incomplete": 1,
+        "unsupported": 2,
+        "correct": 8,
+        "retrieval_miss": 1
+      },
+      "plan": {
+        "diagnosis": "Two unsupported CONTRADICT assertions were made from sentences that do not establish the claimed contradiction, while one SUPPORT was incomplete because the cited sentence only framed the question rather than stating the finding. The threshold is low enough to admit weak contradictory evidence, and the review step is absent, so it cannot catch overreach.",
+        "threshold": 55,
+        "memory": {
+          "feature": "CONTRADICT/3/weak",
+          "delta": -15
+        },
+        "review": "Reconsider whether the cited sentence directly supports the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score."
+      },
+      "options": {
+        "A": {
+          "state": {
+            "threshold": 55,
+            "memory": {},
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7479027370846167,
+            "evidence": 0.4,
+            "joint": 0.5625,
+            "false": 0.4666666666666667,
+            "abstain": 0.0,
+            "false_n": 7,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 26,
+              "unsupported": 7,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 33,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "B": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15
+            },
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7289645220679702,
+            "evidence": 0.4044943820224719,
+            "joint": 0.5714285714285714,
+            "false": 0.4666666666666667,
+            "abstain": 0.0,
+            "false_n": 7,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 26,
+              "unsupported": 7,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 32,
+            "invalid": false
+          },
+          "reasons": []
+        },
+        "C": {
+          "state": {
+            "threshold": 50,
+            "memory": {},
+            "review": "Reconsider whether the cited sentence directly supports the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7479027370846167,
+            "evidence": 0.4,
+            "joint": 0.5625,
+            "false": 0.4666666666666667,
+            "abstain": 0.0,
+            "false_n": 7,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 26,
+              "unsupported": 7,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 33,
+            "invalid": true
+          },
+          "reasons": [
+            "联合 F1 未严格提高",
+            "格式异常"
+          ]
+        }
+      },
+      "choice": "B",
+      "after": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15
+        },
+        "review": ""
+      },
+      "retained": {
+        "n": 45,
+        "macro": 0.7289645220679702,
+        "evidence": 0.4044943820224719,
+        "joint": 0.5714285714285714,
+        "false": 0.4666666666666667,
+        "abstain": 0.0,
+        "false_n": 7,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 26,
+          "unsupported": 7,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 32,
+        "invalid": false
+      }
+    },
+    {
+      "round": 2,
+      "before": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15
+        },
+        "review": ""
+      },
+      "feedback_ids": [
+        93,
+        315,
+        241,
+        704,
+        334,
+        244,
+        469,
+        698,
+        308,
+        1261,
+        1126,
+        772
+      ],
+      "errors": {
+        "retrieval_miss": 3,
+        "unsupported": 3,
+        "correct": 4,
+        "incomplete": 1,
+        "polarity": 1
+      },
+      "plan": {
+        "diagnosis": "The batch shows unsupported assertions from sentences that only describe related findings or associations, plus a polarity error where an association with increased mortality was read as support for a different exposure. Several retrieval misses remain because the threshold and memory offsets admit weak or incomplete evidence, and the empty review field cannot catch overreach.",
+        "threshold": 55,
+        "memory": {
+          "feature": "SUPPORT/3/weak",
+          "delta": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different exposure or outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score."
+      },
+      "options": {
+        "A": {
+          "state": {
+            "threshold": 55,
+            "memory": {
+              "CONTRADICT/3/weak": -15
+            },
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7289645220679702,
+            "evidence": 0.4044943820224719,
+            "joint": 0.5714285714285714,
+            "false": 0.4666666666666667,
+            "abstain": 0.0,
+            "false_n": 7,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 26,
+              "unsupported": 7,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 32,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "B": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7552371000646861,
+            "evidence": 0.4090909090909091,
+            "joint": 0.5806451612903226,
+            "false": 0.4,
+            "abstain": 0.0,
+            "false_n": 6,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 27,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 6,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 31,
+            "invalid": false
+          },
+          "reasons": []
+        },
+        "C": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely framing a question, describing a related association, or reporting a different exposure or outcome. If the sentence is only background or does not warrant the direction, reduce the score; if it clearly warrants it, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7289645220679702,
+            "evidence": 0.4044943820224719,
+            "joint": 0.5714285714285714,
+            "false": 0.4666666666666667,
+            "abstain": 0.0,
+            "false_n": 7,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 26,
+              "unsupported": 7,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 32,
+            "invalid": true
+          },
+          "reasons": [
+            "联合 F1 未严格提高",
+            "格式异常"
+          ]
+        }
+      },
+      "choice": "B",
+      "after": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": ""
+      },
+      "retained": {
+        "n": 45,
+        "macro": 0.7552371000646861,
+        "evidence": 0.4090909090909091,
+        "joint": 0.5806451612903226,
+        "false": 0.4,
+        "abstain": 0.0,
+        "false_n": 6,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 27,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "unsupported": 6,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 31,
+        "invalid": false
+      }
+    },
+    {
+      "round": 3,
+      "before": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": ""
+      },
+      "feedback_ids": [
+        1053,
+        161,
+        1118,
+        1257,
+        965,
+        749,
+        591,
+        1138,
+        122,
+        203,
+        1065,
+        499
+      ],
+      "errors": {
+        "correct": 7,
+        "unsupported": 1,
+        "retrieval_miss": 4
+      },
+      "plan": {
+        "diagnosis": "The batch contains one unsupported SUPPORT assertion where the cited sentence describes a structural study rather than establishing the claimed taxonomic membership, and several retrieval misses where relevant evidence was not asserted. The active threshold and memory offsets still admit weak evidence, while the empty review field cannot catch overreach from sentences that only describe related findings.",
+        "threshold": 55,
+        "memory": {
+          "feature": "SUPPORT/2/weak",
+          "delta": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "options": {
+        "A": {
+          "state": {
+            "threshold": 55,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7552371000646861,
+            "evidence": 0.4090909090909091,
+            "joint": 0.5806451612903226,
+            "false": 0.4,
+            "abstain": 0.0,
+            "false_n": 6,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 27,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 6,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 31,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "B": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15,
+              "SUPPORT/2/weak": -15
+            },
+            "review": ""
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7342312008978675,
+            "evidence": 0.41379310344827586,
+            "joint": 0.5901639344262295,
+            "false": 0.4,
+            "abstain": 0.0,
+            "false_n": 6,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 27,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 6,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 30,
+            "invalid": false
+          },
+          "reasons": []
+        },
+        "C": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7597222222222223,
+            "evidence": 0.42857142857142855,
+            "joint": 0.6206896551724138,
+            "false": 0.26666666666666666,
+            "abstain": 0.0,
+            "false_n": 4,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 29,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 4,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 27,
+            "invalid": false
+          },
+          "reasons": []
+        }
+      },
+      "choice": "C",
+      "after": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "retained": {
+        "n": 45,
+        "macro": 0.7597222222222223,
+        "evidence": 0.42857142857142855,
+        "joint": 0.6206896551724138,
+        "false": 0.26666666666666666,
+        "abstain": 0.0,
+        "false_n": 4,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 29,
+          "retrieval_miss": 8,
+          "incomplete": 3,
+          "unsupported": 4,
+          "wrong_doc": 1
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 27,
+        "invalid": false
+      }
+    },
+    {
+      "round": 4,
+      "before": {
+        "threshold": 50,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "feedback_ids": [
+        71,
+        222,
+        349,
+        531,
+        745,
+        766,
+        1156,
+        1208,
+        1215,
+        1235,
+        1330,
+        1351
+      ],
+      "errors": {
+        "polarity": 1,
+        "correct": 5,
+        "wrong_doc": 1,
+        "retrieval_miss": 2,
+        "unsupported": 3
+      },
+      "plan": {
+        "diagnosis": "The batch still contains unsupported assertions from sentences that only describe related associations or background, plus a polarity error where a GAP finding was read as contradicting a killing claim. Weak SUPPORT evidence is admitted too readily, and the review instruction does not sufficiently distinguish direct warrant from mere association.",
+        "threshold": 55,
+        "memory": {
+          "feature": "SUPPORT/2/weak",
+          "delta": -20
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related association, mechanism, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "options": {
+        "A": {
+          "state": {
+            "threshold": 55,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.758141321044547,
+            "evidence": 0.43902439024390244,
+            "joint": 0.6428571428571429,
+            "false": 0.2,
+            "abstain": 0.045454545454545456,
+            "false_n": 3,
+            "abstain_n": 1,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 30,
+              "retrieval_miss": 8,
+              "abstain": 1,
+              "wrong_doc": 1,
+              "incomplete": 2,
+              "unsupported": 3
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 25,
+            "invalid": false
+          },
+          "reasons": []
+        },
+        "B": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15,
+              "SUPPORT/2/weak": -20
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.7597222222222223,
+            "evidence": 0.42857142857142855,
+            "joint": 0.6206896551724138,
+            "false": 0.26666666666666666,
+            "abstain": 0.0,
+            "false_n": 4,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 29,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 4,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 27,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "C": {
+          "state": {
+            "threshold": 50,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related association, mechanism, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.782051282051282,
+            "evidence": 0.4235294117647059,
+            "joint": 0.6101694915254238,
+            "false": 0.26666666666666666,
+            "abstain": 0.0,
+            "false_n": 4,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 29,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "unsupported": 4,
+              "wrong_doc": 1
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 28,
+            "invalid": true
+          },
+          "reasons": [
+            "联合 F1 未严格提高",
+            "格式异常"
+          ]
+        }
+      },
+      "choice": "A",
+      "after": {
+        "threshold": 55,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "retained": {
+        "n": 45,
+        "macro": 0.758141321044547,
+        "evidence": 0.43902439024390244,
+        "joint": 0.6428571428571429,
+        "false": 0.2,
+        "abstain": 0.045454545454545456,
+        "false_n": 3,
+        "abstain_n": 1,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 30,
+          "retrieval_miss": 8,
+          "abstain": 1,
+          "wrong_doc": 1,
+          "incomplete": 2,
+          "unsupported": 3
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 25,
+        "invalid": false
+      }
+    },
+    {
+      "round": 5,
+      "before": {
+        "threshold": 55,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "feedback_ids": [
+        66,
+        120,
+        341,
+        345,
+        428,
+        454,
+        472,
+        542,
+        645,
+        1044,
+        1381,
+        1387
+      ],
+      "errors": {
+        "correct": 8,
+        "unsupported": 2,
+        "retrieval_miss": 1,
+        "wrong_doc": 1
+      },
+      "plan": {
+        "diagnosis": "The batch has two unsupported assertions: a SUPPORT from a sentence about cell-cycle exit and differentiation that does not address apoptosis, and a CONTRADICT from a sentence reporting lifespan extension that does not establish the claimed reduction. Weak SUPPORT evidence is still admitted too readily, and the review instruction should more sharply distinguish direct warrant from related findings.",
+        "threshold": 60,
+        "memory": {
+          "feature": "SUPPORT/2/weak",
+          "delta": -20
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related process, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "options": {
+        "A": {
+          "state": {
+            "threshold": 60,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.758141321044547,
+            "evidence": 0.43902439024390244,
+            "joint": 0.6428571428571429,
+            "false": 0.2,
+            "abstain": 0.045454545454545456,
+            "false_n": 3,
+            "abstain_n": 1,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 30,
+              "retrieval_miss": 8,
+              "abstain": 1,
+              "wrong_doc": 1,
+              "incomplete": 2,
+              "unsupported": 3
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 25,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "B": {
+          "state": {
+            "threshold": 55,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15,
+              "SUPPORT/2/weak": -20
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.758141321044547,
+            "evidence": 0.43902439024390244,
+            "joint": 0.6428571428571429,
+            "false": 0.2,
+            "abstain": 0.045454545454545456,
+            "false_n": 3,
+            "abstain_n": 1,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 30,
+              "retrieval_miss": 8,
+              "abstain": 1,
+              "wrong_doc": 1,
+              "incomplete": 2,
+              "unsupported": 3
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 25,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        },
+        "C": {
+          "state": {
+            "threshold": 55,
+            "memory": {
+              "CONTRADICT/3/weak": -15,
+              "SUPPORT/3/weak": -15
+            },
+            "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related process, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+          },
+          "score": {
+            "n": 45,
+            "macro": 0.8040454169486427,
+            "evidence": 0.42857142857142855,
+            "joint": 0.6206896551724138,
+            "false": 0.2,
+            "abstain": 0.0,
+            "false_n": 3,
+            "abstain_n": 0,
+            "nei_n": 15,
+            "available_n": 22,
+            "errors": {
+              "correct": 30,
+              "retrieval_miss": 8,
+              "incomplete": 3,
+              "wrong_doc": 1,
+              "unsupported": 3
+            },
+            "joint_n": 18,
+            "gold_n": 31,
+            "pred_n": 27,
+            "invalid": false
+          },
+          "reasons": [
+            "联合 F1 未严格提高"
+          ]
+        }
+      },
+      "choice": null,
+      "after": {
+        "threshold": 55,
+        "memory": {
+          "CONTRADICT/3/weak": -15,
+          "SUPPORT/3/weak": -15
+        },
+        "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+      },
+      "retained": {
+        "n": 45,
+        "macro": 0.758141321044547,
+        "evidence": 0.43902439024390244,
+        "joint": 0.6428571428571429,
+        "false": 0.2,
+        "abstain": 0.045454545454545456,
+        "false_n": 3,
+        "abstain_n": 1,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 30,
+          "retrieval_miss": 8,
+          "abstain": 1,
+          "wrong_doc": 1,
+          "incomplete": 2,
+          "unsupported": 3
+        },
+        "joint_n": 18,
+        "gold_n": 31,
+        "pred_n": 25,
+        "invalid": false
+      }
+    }
+  ],
+  "frozen": {
+    "threshold": 55,
+    "memory": {
+      "CONTRADICT/3/weak": -15,
+      "SUPPORT/3/weak": -15
+    },
+    "review": "Reconsider whether the cited sentence directly warrants the claimed direction. Check that it states the relevant finding rather than merely describing a related structure, association, or background detail. If the sentence does not establish the claim, reduce the score; if it clearly warrants the direction, keep the score."
+  }
+}

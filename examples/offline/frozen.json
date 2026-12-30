@@ -1,0 +1,27 @@
+{
+  "G0": {
+    "threshold": 50,
+    "limit": 1,
+    "memory": {}
+  },
+  "G1": {
+    "threshold": 50,
+    "limit": 1,
+    "memory": {}
+  },
+  "G2": {
+    "threshold": 50,
+    "limit": 3,
+    "memory": {}
+  },
+  "G3": {
+    "threshold": 50,
+    "limit": 3,
+    "memory": {}
+  },
+  "G4": {
+    "threshold": 50,
+    "limit": 1,
+    "memory": {}
+  }
+}

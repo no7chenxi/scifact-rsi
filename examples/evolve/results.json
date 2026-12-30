@@ -1,0 +1,5010 @@
+{
+  "retrieval": {
+    "n": 60,
+    "labels": {
+      "NEI": 20,
+      "SUPPORT": 20,
+      "CONTRADICT": 20
+    },
+    "eligible": 40,
+    "hits": 35,
+    "hit_at_3": 0.875
+  },
+  "scores": [
+    {
+      "n": 60,
+      "macro": 0.6372859025032938,
+      "evidence": 0.42105263157894735,
+      "joint": 0.5274725274725275,
+      "false": 0.7,
+      "abstain": 0.02857142857142857,
+      "false_n": 14,
+      "abstain_n": 1,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "unsupported": 14,
+        "correct": 30,
+        "incomplete": 8,
+        "retrieval_miss": 5,
+        "polarity": 2,
+        "abstain": 1
+      },
+      "joint_n": 24,
+      "gold_n": 41,
+      "pred_n": 50,
+      "invalid": false
+    },
+    {
+      "n": 60,
+      "macro": 0.6372859025032938,
+      "evidence": 0.42105263157894735,
+      "joint": 0.5274725274725275,
+      "false": 0.7,
+      "abstain": 0.02857142857142857,
+      "false_n": 14,
+      "abstain_n": 1,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "unsupported": 14,
+        "correct": 30,
+        "incomplete": 8,
+        "retrieval_miss": 5,
+        "polarity": 2,
+        "abstain": 1
+      },
+      "joint_n": 24,
+      "gold_n": 41,
+      "pred_n": 50,
+      "invalid": false
+    },
+    {
+      "n": 60,
+      "macro": 0.6828847481021394,
+      "evidence": 0.42748091603053434,
+      "joint": 0.5393258426966292,
+      "false": 0.6,
+      "abstain": 0.02857142857142857,
+      "false_n": 12,
+      "abstain_n": 1,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "unsupported": 12,
+        "correct": 32,
+        "incomplete": 8,
+        "retrieval_miss": 5,
+        "polarity": 2,
+        "abstain": 1
+      },
+      "joint_n": 24,
+      "gold_n": 41,
+      "pred_n": 48,
+      "invalid": false
+    },
+    {
+      "n": 60,
+      "macro": 0.764655541292255,
+      "evidence": 0.448,
+      "joint": 0.5783132530120482,
+      "false": 0.35,
+      "abstain": 0.02857142857142857,
+      "false_n": 7,
+      "abstain_n": 1,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "correct": 37,
+        "incomplete": 8,
+        "unsupported": 7,
+        "retrieval_miss": 5,
+        "polarity": 2,
+        "abstain": 1
+      },
+      "joint_n": 24,
+      "gold_n": 41,
+      "pred_n": 42,
+      "invalid": true
+    },
+    {
+      "n": 60,
+      "macro": 0.7847241837449915,
+      "evidence": 0.45,
+      "joint": 0.5897435897435898,
+      "false": 0.2,
+      "abstain": 0.08571428571428572,
+      "false_n": 4,
+      "abstain_n": 3,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "correct": 39,
+        "incomplete": 7,
+        "abstain": 3,
+        "unsupported": 4,
+        "retrieval_miss": 5,
+        "polarity": 2
+      },
+      "joint_n": 23,
+      "gold_n": 41,
+      "pred_n": 37,
+      "invalid": true
+    },
+    {
+      "n": 60,
+      "macro": 0.7847241837449915,
+      "evidence": 0.45,
+      "joint": 0.5897435897435898,
+      "false": 0.2,
+      "abstain": 0.08571428571428572,
+      "false_n": 4,
+      "abstain_n": 3,
+      "nei_n": 20,
+      "available_n": 35,
+      "errors": {
+        "correct": 39,
+        "incomplete": 7,
+        "abstain": 3,
+        "unsupported": 4,
+        "retrieval_miss": 5,
+        "polarity": 2
+      },
+      "joint_n": 23,
+      "gold_n": 41,
+      "pred_n": 37,
+      "invalid": true
+    }
+  ],
+  "predictions": [
+    {
+      "round": 0,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 10958594,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 11902109,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20821402,
+      "label": "SUPPORT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 5633876,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 0,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 0,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 57574395,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 5293024,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 0,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 34469966,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 35087728,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 0,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 0,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 21414718,
+      "label": "SUPPORT",
+      "sentences": [
+        9
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 9988425,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 32408470,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": 0,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": 0,
+      "doc": 5691302,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 0,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 9655347,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 0,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 0,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 0,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 0,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 0,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 10958594,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 11902109,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20821402,
+      "label": "SUPPORT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 5633876,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 1,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 1,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 57574395,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 5293024,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 1,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 34469966,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 35087728,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 1,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 1,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 21414718,
+      "label": "SUPPORT",
+      "sentences": [
+        9
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 9988425,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 32408470,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": 0,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": 0,
+      "doc": 5691302,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 1,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 9655347,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 1,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 1,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 1,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 1,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 1,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 10958594,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 11902109,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20821402,
+      "label": "SUPPORT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 5633876,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 2,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 2,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 5293024,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 2,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 35087728,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 2,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 2,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 21414718,
+      "label": "SUPPORT",
+      "sentences": [
+        9
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 9988425,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 32408470,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": 0,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": 0,
+      "doc": 5691302,
+      "label": "CONTRADICT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 2,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": 0,
+      "doc": 9655347,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 2,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 2,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 2,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 2,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 2,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": 11902109,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": 20821402,
+      "label": "SUPPORT",
+      "sentences": [
+        4
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 3,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 3,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -5,
+      "doc": 5293024,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -10,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 3,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -15,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 3,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 3,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": 21414718,
+      "label": "SUPPORT",
+      "sentences": [
+        9
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": 9988425,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -10,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": -10,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": -20,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 3,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 3,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 3,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 3,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 3,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": -10,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 3,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 4,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 4,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 4,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 4,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -5,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -10,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 4,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -15,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 4,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 4,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 4,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -10,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 4,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": -10,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 4,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": -20,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 4,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 4,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 4,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 4,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 4,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": -10,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 4,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 18,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 67,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 21295300,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 78,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 5099266,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 159,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 9394119,
+      "label": "SUPPORT",
+      "sentences": [
+        17
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 173,
+      "gold": "NEI",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 210,
+      "gold": "SUPPORT",
+      "raw_score": 95,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13794374,
+      "label": "SUPPORT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 346,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 5,
+      "id": 357,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 367,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 27099731,
+      "label": "SUPPORT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 371,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 1550937,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 396,
+      "gold": "CONTRADICT",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": 0,
+      "doc": 1456068,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 398,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 20261352,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 5,
+      "id": 401,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 455,
+      "gold": "SUPPORT",
+      "raw_score": 20,
+      "feature": "SUPPORT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 5,
+      "id": 505,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 22703082,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 563,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 2867345,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 566,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 16120395,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 579,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 34139429,
+      "label": "CONTRADICT",
+      "sentences": [
+        13
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 600,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 12258338,
+      "label": "CONTRADICT",
+      "sentences": [
+        11
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 640,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 21392703,
+      "label": "SUPPORT",
+      "sentences": [
+        1
+      ],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 5,
+      "id": 647,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 15041758,
+      "label": "CONTRADICT",
+      "sentences": [
+        8
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 655,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 658,
+      "gold": "NEI",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -5,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 662,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -10,
+      "doc": 37204802,
+      "label": "CONTRADICT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 680,
+      "gold": "CONTRADICT",
+      "raw_score": 5,
+      "feature": "empty",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 5,
+      "id": 709,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": 0,
+      "doc": 22442133,
+      "label": "SUPPORT",
+      "sentences": [
+        6
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 732,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 739,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 762,
+      "gold": "NEI",
+      "raw_score": 72,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 787,
+      "gold": "CONTRADICT",
+      "raw_score": 82,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 4740447,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 816,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -15,
+      "doc": 8148304,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 818,
+      "gold": "SUPPORT",
+      "raw_score": 10,
+      "feature": "SUPPORT/0/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 5,
+      "id": 854,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 12206390,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 927,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 16390264,
+      "label": "CONTRADICT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 933,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": -15,
+      "doc": 14711483,
+      "label": "CONTRADICT",
+      "sentences": [
+        12
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 5,
+      "id": 951,
+      "gold": "SUPPORT",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 5,
+      "id": 954,
+      "gold": "SUPPORT",
+      "raw_score": 82,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 3355397,
+      "label": "SUPPORT",
+      "sentences": [
+        12
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 969,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 989,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1025,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "CONTRADICT/3/weak",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1027,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": -10,
+      "doc": 3113630,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 5,
+      "id": 1030,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 6441369,
+      "label": "SUPPORT",
+      "sentences": [
+        2
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1037,
+      "gold": "NEI",
+      "raw_score": 78,
+      "feature": "SUPPORT/3/strong",
+      "review_delta": -10,
+      "doc": 16287725,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 5,
+      "id": 1085,
+      "gold": "NEI",
+      "raw_score": 62,
+      "feature": "CONTRADICT/3/strong",
+      "review_delta": -15,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1101,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": -20,
+      "doc": 3874000,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "polarity"
+    },
+    {
+      "round": 5,
+      "id": 1168,
+      "gold": "NEI",
+      "raw_score": 35,
+      "feature": "SUPPORT/1/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1177,
+      "gold": "SUPPORT",
+      "raw_score": 88,
+      "feature": "SUPPORT/4/strong",
+      "review_delta": 0,
+      "doc": 13910150,
+      "label": "SUPPORT",
+      "sentences": [
+        0
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1205,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5558754,
+      "label": "CONTRADICT",
+      "sentences": [
+        10
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1210,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": 0,
+      "doc": 4928282,
+      "label": "SUPPORT",
+      "sentences": [
+        3
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 1228,
+      "gold": "CONTRADICT",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 25641414,
+      "label": "CONTRADICT",
+      "sentences": [
+        7
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1284,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/strong",
+      "review_delta": 0,
+      "doc": 3578380,
+      "label": "CONTRADICT",
+      "sentences": [
+        9
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1293,
+      "gold": "CONTRADICT",
+      "raw_score": 55,
+      "feature": "CONTRADICT/2/weak",
+      "review_delta": 0,
+      "doc": 43329366,
+      "label": "CONTRADICT",
+      "sentences": [
+        2
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 1295,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21239672,
+      "label": "CONTRADICT",
+      "sentences": [
+        6
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 1306,
+      "gold": "NEI",
+      "raw_score": 12,
+      "feature": "CONTRADICT/0/strong",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1311,
+      "gold": "SUPPORT",
+      "raw_score": 55,
+      "feature": "SUPPORT/2/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "retrieval_miss"
+    },
+    {
+      "round": 5,
+      "id": 1327,
+      "gold": "CONTRADICT",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": 0,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "abstain"
+    },
+    {
+      "round": 5,
+      "id": 1350,
+      "gold": "NEI",
+      "raw_score": 88,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 5377642,
+      "label": "CONTRADICT",
+      "sentences": [
+        1
+      ],
+      "error": "unsupported"
+    },
+    {
+      "round": 5,
+      "id": 1373,
+      "gold": "CONTRADICT",
+      "raw_score": 92,
+      "feature": "CONTRADICT/4/weak",
+      "review_delta": 0,
+      "doc": 21003930,
+      "label": "CONTRADICT",
+      "sentences": [
+        15
+      ],
+      "error": "correct"
+    },
+    {
+      "round": 5,
+      "id": 1392,
+      "gold": "SUPPORT",
+      "raw_score": 92,
+      "feature": "SUPPORT/4/weak",
+      "review_delta": -10,
+      "doc": 6766459,
+      "label": "SUPPORT",
+      "sentences": [
+        5
+      ],
+      "error": "incomplete"
+    },
+    {
+      "round": 5,
+      "id": 1405,
+      "gold": "NEI",
+      "raw_score": 20,
+      "feature": "CONTRADICT/1/weak",
+      "review_delta": -10,
+      "doc": null,
+      "label": "NEI",
+      "sentences": [],
+      "error": "correct"
+    }
+  ],
+  "calls": 125
+}

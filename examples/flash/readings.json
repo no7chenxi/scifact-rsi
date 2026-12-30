@@ -1,0 +1,2384 @@
+{
+  "first": {
+    "863": {
+      "doc": 16361581,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        2,
+        3,
+        4
+      ]
+    },
+    "425": {
+      "doc": 33257464,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        11,
+        9,
+        10
+      ]
+    },
+    "751": {
+      "doc": 19800147,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        7,
+        4,
+        3
+      ]
+    },
+    "403": {
+      "doc": 27437459,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        6,
+        5
+      ]
+    },
+    "1115": {
+      "doc": 44048701,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        15,
+        11,
+        16
+      ]
+    },
+    "568": {
+      "doc": 23418635,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        5,
+        7
+      ]
+    },
+    "26": {
+      "doc": 79696454,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "43": {
+      "doc": 7224723,
+      "label": "CONTRADICT",
+      "score": 62,
+      "sentences": [
+        2,
+        3,
+        4
+      ]
+    },
+    "861": {
+      "doc": 16066726,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        5,
+        4
+      ]
+    },
+    "856": {
+      "doc": 6407356,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        0,
+        10,
+        2
+      ]
+    },
+    "1004": {
+      "doc": 3952288,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        3,
+        4,
+        2
+      ]
+    },
+    "1073": {
+      "doc": 4824840,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        10,
+        13,
+        11
+      ]
+    },
+    "93": {
+      "doc": 4399311,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        2,
+        4,
+        5
+      ]
+    },
+    "315": {
+      "doc": 26735905,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1,
+        2
+      ]
+    },
+    "241": {
+      "doc": 11557602,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "704": {
+      "doc": 18276599,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        1,
+        3,
+        6
+      ]
+    },
+    "334": {
+      "doc": 25079962,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        1,
+        13,
+        12
+      ]
+    },
+    "244": {
+      "doc": 21498497,
+      "label": "SUPPORT",
+      "score": 15,
+      "sentences": [
+        1
+      ]
+    },
+    "469": {
+      "doc": 15889329,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        0,
+        7,
+        8
+      ]
+    },
+    "698": {
+      "doc": 22544171,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        2,
+        4,
+        6
+      ]
+    },
+    "308": {
+      "doc": 7821634,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        9,
+        5,
+        4
+      ]
+    },
+    "1261": {
+      "doc": 13023410,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        1,
+        5,
+        0
+      ]
+    },
+    "1126": {
+      "doc": 21009874,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        14,
+        12,
+        15
+      ]
+    },
+    "772": {
+      "doc": 24922825,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        7
+      ]
+    },
+    "1053": {
+      "doc": 129199129,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        8,
+        9
+      ]
+    },
+    "161": {
+      "doc": 6903077,
+      "label": "SUPPORT",
+      "score": 55,
+      "sentences": [
+        1
+      ]
+    },
+    "1118": {
+      "doc": 23351136,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        2
+      ]
+    },
+    "1257": {
+      "doc": 25451374,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        4,
+        9
+      ]
+    },
+    "965": {
+      "doc": 2820454,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        7,
+        4,
+        6
+      ]
+    },
+    "749": {
+      "doc": 40608679,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        0,
+        5
+      ]
+    },
+    "591": {
+      "doc": 14682243,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        8
+      ]
+    },
+    "1138": {
+      "doc": 43619625,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        9,
+        6,
+        7
+      ]
+    },
+    "122": {
+      "doc": 36497180,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        4,
+        2
+      ]
+    },
+    "203": {
+      "doc": 9558539,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        1,
+        7,
+        4
+      ]
+    },
+    "1065": {
+      "doc": 20418809,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        4,
+        3,
+        2
+      ]
+    },
+    "499": {
+      "doc": 26064662,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        10,
+        14,
+        15
+      ]
+    },
+    "916": {
+      "doc": 18037805,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        5
+      ]
+    },
+    "826": {
+      "doc": 26025370,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        9,
+        6,
+        8
+      ]
+    },
+    "942": {
+      "doc": 16737210,
+      "label": "SUPPORT",
+      "score": 55,
+      "sentences": [
+        8,
+        11,
+        1
+      ]
+    },
+    "1054": {
+      "doc": 10072941,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        4,
+        9,
+        5
+      ]
+    },
+    "12": {
+      "doc": 33409100,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        11,
+        12,
+        5
+      ]
+    },
+    "548": {
+      "doc": 9334631,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        5,
+        11
+      ]
+    },
+    "585": {
+      "doc": 8428935,
+      "label": "CONTRADICT",
+      "score": 55,
+      "sentences": [
+        8,
+        13
+      ]
+    },
+    "186": {
+      "doc": 13900610,
+      "label": "SUPPORT",
+      "score": 55,
+      "sentences": [
+        8,
+        7,
+        14
+      ]
+    },
+    "1374": {
+      "doc": 21623140,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        2
+      ]
+    },
+    "980": {
+      "doc": 20128547,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        4,
+        5
+      ]
+    },
+    "846": {
+      "doc": 22696649,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        4,
+        2
+      ]
+    },
+    "1309": {
+      "doc": 18231807,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        2,
+        3,
+        4
+      ]
+    },
+    "897": {
+      "doc": 14338915,
+      "label": "SUPPORT",
+      "score": 15,
+      "sentences": [
+        4,
+        5
+      ]
+    },
+    "618": {
+      "doc": 24706198,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "488": {
+      "doc": 1780819,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        7,
+        11,
+        10
+      ]
+    },
+    "572": {
+      "doc": 13231899,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        2,
+        4,
+        6
+      ]
+    },
+    "1238": {
+      "doc": 3654468,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        12
+      ]
+    },
+    "356": {
+      "doc": 6144337,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        6,
+        1,
+        3
+      ]
+    },
+    "1035": {
+      "doc": 15803282,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        3,
+        4,
+        2
+      ]
+    },
+    "685": {
+      "doc": 14446279,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        0
+      ]
+    },
+    "767": {
+      "doc": 2488880,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        9,
+        8,
+        10
+      ]
+    },
+    "60": {
+      "doc": 13899137,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        11,
+        5,
+        9
+      ]
+    },
+    "663": {
+      "doc": 22080671,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        2,
+        5
+      ]
+    },
+    "867": {
+      "doc": 14340571,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        6,
+        10,
+        5
+      ]
+    },
+    "899": {
+      "doc": 13106686,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        2,
+        6
+      ]
+    },
+    "382": {
+      "doc": 17412260,
+      "label": "SUPPORT",
+      "score": 72,
+      "sentences": [
+        4,
+        7,
+        3
+      ]
+    },
+    "255": {
+      "doc": 5850219,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        10,
+        9,
+        3
+      ]
+    },
+    "582": {
+      "doc": 14260013,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        8,
+        5,
+        12
+      ]
+    },
+    "474": {
+      "doc": 1471041,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        4
+      ]
+    },
+    "332": {
+      "doc": 29023309,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        1,
+        3,
+        4
+      ]
+    },
+    "939": {
+      "doc": 25895285,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        0,
+        9
+      ]
+    },
+    "810": {
+      "doc": 22186938,
+      "label": "SUPPORT",
+      "score": 10,
+      "sentences": [
+        3
+      ]
+    },
+    "98": {
+      "doc": 6540064,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        12,
+        16
+      ]
+    },
+    "643": {
+      "doc": 17150648,
+      "label": "CONTRADICT",
+      "score": 15,
+      "sentences": [
+        2
+      ]
+    },
+    "790": {
+      "doc": 17438862,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1,
+        2
+      ]
+    },
+    "168": {
+      "doc": 5824985,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        11,
+        5
+      ]
+    },
+    "1170": {
+      "doc": 18956141,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        4,
+        3,
+        1
+      ]
+    },
+    "1294": {
+      "doc": 11011905,
+      "label": "CONTRADICT",
+      "score": 62,
+      "sentences": [
+        3,
+        5,
+        2
+      ]
+    },
+    "479": {
+      "doc": 6325527,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        2,
+        4
+      ]
+    },
+    "633": {
+      "doc": 5172048,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        3,
+        6,
+        7
+      ]
+    },
+    "330": {
+      "doc": 9505448,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        6
+      ]
+    },
+    "963": {
+      "doc": 4067274,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        3,
+        6
+      ]
+    },
+    "317": {
+      "doc": 4506414,
+      "label": "CONTRADICT",
+      "score": 82,
+      "sentences": [
+        9,
+        8,
+        10
+      ]
+    },
+    "1106": {
+      "doc": 6710713,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        8,
+        7,
+        9
+      ]
+    },
+    "32": {
+      "doc": 12428497,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        8,
+        4
+      ]
+    },
+    "743": {
+      "doc": 32159283,
+      "label": "CONTRADICT",
+      "score": 82,
+      "sentences": [
+        8,
+        7
+      ]
+    },
+    "577": {
+      "doc": 8133050,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        8
+      ]
+    },
+    "42": {
+      "doc": 18174210,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        10,
+        8,
+        2
+      ]
+    },
+    "552": {
+      "doc": 1471041,
+      "label": "CONTRADICT",
+      "score": 72,
+      "sentences": [
+        3,
+        5
+      ]
+    },
+    "491": {
+      "doc": 56893404,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        3
+      ]
+    },
+    "649": {
+      "doc": 24159217,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "475": {
+      "doc": 195689757,
+      "label": "SUPPORT",
+      "score": 72,
+      "sentences": [
+        1,
+        2,
+        3
+      ]
+    },
+    "805": {
+      "doc": 22180793,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        4,
+        3,
+        6
+      ]
+    },
+    "1303": {
+      "doc": 12631697,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        1,
+        2,
+        4
+      ]
+    },
+    "1370": {
+      "doc": 30720103,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "129": {
+      "doc": 27768226,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        2,
+        10,
+        11
+      ]
+    },
+    "1241": {
+      "doc": 14296612,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        7,
+        6
+      ]
+    },
+    "831": {
+      "doc": 52873726,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        6,
+        4
+      ]
+    },
+    "1137": {
+      "doc": 33370,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        9,
+        6,
+        7
+      ]
+    },
+    "1245": {
+      "doc": 11748341,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "208": {
+      "doc": 13519661,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1,
+        7,
+        8
+      ]
+    },
+    "967": {
+      "doc": 8997410,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        2,
+        1
+      ]
+    },
+    "1379": {
+      "doc": 17450673,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        5,
+        6,
+        9
+      ]
+    },
+    "578": {
+      "doc": 8764879,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        7,
+        5
+      ]
+    },
+    "54": {
+      "doc": 3973445,
+      "label": "CONTRADICT",
+      "score": 82,
+      "sentences": [
+        1,
+        2,
+        7
+      ]
+    },
+    "659": {
+      "doc": 1215116,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        1
+      ]
+    },
+    "1020": {
+      "doc": 9433958,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        3,
+        2,
+        4
+      ]
+    },
+    "982": {
+      "doc": 2988714,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        6,
+        4
+      ]
+    },
+    "386": {
+      "doc": 16495649,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        8,
+        6
+      ]
+    },
+    "219": {
+      "doc": 21366394,
+      "label": "CONTRADICT",
+      "score": 90,
+      "sentences": [
+        2,
+        3,
+        4
+      ]
+    },
+    "544": {
+      "doc": 10559501,
+      "label": "SUPPORT",
+      "score": 10,
+      "sentences": [
+        0,
+        4
+      ]
+    },
+    "238": {
+      "doc": 4463811,
+      "label": "SUPPORT",
+      "score": 10,
+      "sentences": []
+    },
+    "1100": {
+      "doc": 21557614,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        0,
+        2
+      ]
+    },
+    "300": {
+      "doc": 16120395,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        0,
+        1
+      ]
+    },
+    "525": {
+      "doc": 13639330,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        2,
+        1
+      ]
+    },
+    "956": {
+      "doc": 12956194,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        3,
+        4
+      ]
+    },
+    "637": {
+      "doc": 31019903,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        2,
+        3
+      ]
+    },
+    "295": {
+      "doc": 20310709,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        2,
+        6,
+        4
+      ]
+    },
+    "700": {
+      "doc": 4350400,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        5,
+        4,
+        8
+      ]
+    },
+    "298": {
+      "doc": 39381118,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        0
+      ]
+    },
+    "690": {
+      "doc": 18174210,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "213": {
+      "doc": 27054878,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        5,
+        6,
+        1
+      ]
+    },
+    "72": {
+      "doc": 18895793,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "1395": {
+      "doc": 19343151,
+      "label": "CONTRADICT",
+      "score": 12,
+      "sentences": [
+        8,
+        4
+      ]
+    },
+    "781": {
+      "doc": 8246922,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        7,
+        6,
+        11
+      ]
+    },
+    "1332": {
+      "doc": 16488405,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        0,
+        4
+      ]
+    },
+    "75": {
+      "doc": 13965483,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        1,
+        2
+      ]
+    },
+    "729": {
+      "doc": 26851674,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        1,
+        0
+      ]
+    },
+    "1014": {
+      "doc": 6277638,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        2,
+        4
+      ]
+    },
+    "623": {
+      "doc": 25599283,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        6,
+        8
+      ]
+    },
+    "1352": {
+      "doc": 12885341,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        1
+      ]
+    },
+    "540": {
+      "doc": 17150648,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        2,
+        5,
+        0
+      ]
+    },
+    "715": {
+      "doc": 9159495,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        4,
+        5
+      ]
+    },
+    "261": {
+      "doc": 46743299,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        0,
+        8,
+        7
+      ]
+    },
+    "728": {
+      "doc": 14492339,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1
+      ]
+    },
+    "1130": {
+      "doc": 17997584,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        3,
+        4
+      ]
+    },
+    "718": {
+      "doc": 17587795,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        3,
+        4
+      ]
+    },
+    "399": {
+      "doc": 791050,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        7,
+        11,
+        0
+      ]
+    },
+    "517": {
+      "doc": 19658917,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "1259": {
+      "doc": 24341590,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        13,
+        11,
+        10
+      ]
+    },
+    "922": {
+      "doc": 17077004,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        9,
+        7
+      ]
+    },
+    "1272": {
+      "doc": 17081238,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        1,
+        0,
+        4
+      ]
+    },
+    "960": {
+      "doc": 8780599,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        6,
+        8
+      ]
+    },
+    "171": {
+      "doc": 12670680,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        1,
+        4,
+        2
+      ]
+    },
+    "985": {
+      "doc": 6828370,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        2,
+        1
+      ]
+    },
+    "99": {
+      "doc": 18810195,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "338": {
+      "doc": 23349986,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        15,
+        12,
+        11
+      ]
+    },
+    "294": {
+      "doc": 10874408,
+      "label": "CONTRADICT",
+      "score": 55,
+      "sentences": [
+        4,
+        7,
+        5
+      ]
+    },
+    "1339": {
+      "doc": 15482274,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        9,
+        10
+      ]
+    },
+    "870": {
+      "doc": 43220289,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        0,
+        7,
+        9
+      ]
+    },
+    "1290": {
+      "doc": 4687948,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        7,
+        13,
+        10
+      ]
+    },
+    "1132": {
+      "doc": 2714623,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        3
+      ]
+    },
+    "324": {
+      "doc": 8724666,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "936": {
+      "doc": 5483793,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        1
+      ]
+    },
+    "1019": {
+      "doc": 1225513,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        8,
+        11,
+        5
+      ]
+    },
+    "118": {
+      "doc": 6372244,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        0,
+        4,
+        1
+      ]
+    },
+    "415": {
+      "doc": 4709641,
+      "label": "SUPPORT",
+      "score": 55,
+      "sentences": [
+        1
+      ]
+    },
+    "1089": {
+      "doc": 17628888,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        7,
+        5,
+        8
+      ]
+    },
+    "1262": {
+      "doc": 44172171,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        4,
+        5,
+        3
+      ]
+    },
+    "793": {
+      "doc": 8551160,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        1
+      ]
+    },
+    "437": {
+      "doc": 5765455,
+      "label": "CONTRADICT",
+      "score": 72,
+      "sentences": [
+        2,
+        6,
+        1
+      ]
+    },
+    "1062": {
+      "doc": 20381484,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        10,
+        8,
+        9
+      ]
+    },
+    "1029": {
+      "doc": 11899391,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        6,
+        2,
+        0
+      ]
+    },
+    "185": {
+      "doc": 18340282,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        0,
+        6,
+        3
+      ]
+    },
+    "533": {
+      "doc": 12991445,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        9,
+        11,
+        5
+      ]
+    },
+    "1088": {
+      "doc": 14863011,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        5,
+        2,
+        7
+      ]
+    },
+    "249": {
+      "doc": 1568684,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        4,
+        3
+      ]
+    },
+    "1232": {
+      "doc": 13905670,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        3,
+        4
+      ]
+    },
+    "1110": {
+      "doc": 10010651,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        1,
+        0
+      ]
+    },
+    "516": {
+      "doc": 29564505,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        13,
+        9,
+        8
+      ]
+    },
+    "619": {
+      "doc": 6673421,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        3,
+        6
+      ]
+    },
+    "1221": {
+      "doc": 21479575,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        5,
+        4
+      ]
+    },
+    "51": {
+      "doc": 45638119,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        4
+      ]
+    },
+    "142": {
+      "doc": 10582939,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        12,
+        8
+      ]
+    },
+    "1336": {
+      "doc": 27910499,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        4,
+        5
+      ]
+    }
+  },
+  "second": {
+    "743": {
+      "doc": 32159283,
+      "label": "CONTRADICT",
+      "score": 82,
+      "sentences": [
+        8,
+        7
+      ]
+    },
+    "577": {
+      "doc": 8133050,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        8
+      ]
+    },
+    "42": {
+      "doc": 18174210,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        10,
+        8,
+        2
+      ]
+    },
+    "552": {
+      "doc": 1471041,
+      "label": "CONTRADICT",
+      "score": 72,
+      "sentences": [
+        3,
+        5
+      ]
+    },
+    "491": {
+      "doc": 56893404,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        3
+      ]
+    },
+    "649": {
+      "doc": 24159217,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "475": {
+      "doc": 195689757,
+      "label": "SUPPORT",
+      "score": 72,
+      "sentences": [
+        1,
+        2,
+        3
+      ]
+    },
+    "805": {
+      "doc": 22180793,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        4,
+        3,
+        6
+      ]
+    },
+    "1303": {
+      "doc": 12631697,
+      "label": "CONTRADICT",
+      "score": 95,
+      "sentences": [
+        1,
+        2,
+        4
+      ]
+    },
+    "1370": {
+      "doc": 30720103,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "129": {
+      "doc": 27768226,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        2,
+        10,
+        11
+      ]
+    },
+    "1241": {
+      "doc": 14296612,
+      "label": "SUPPORT",
+      "score": 72,
+      "sentences": [
+        7,
+        6
+      ]
+    },
+    "831": {
+      "doc": 52873726,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        6,
+        4
+      ]
+    },
+    "1137": {
+      "doc": 33370,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        9,
+        6,
+        7
+      ]
+    },
+    "1245": {
+      "doc": 11748341,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "208": {
+      "doc": 13519661,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1,
+        7,
+        8
+      ]
+    },
+    "967": {
+      "doc": 8997410,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        2,
+        1
+      ]
+    },
+    "1379": {
+      "doc": 17450673,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        5,
+        6,
+        9
+      ]
+    },
+    "578": {
+      "doc": 8764879,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        7,
+        5
+      ]
+    },
+    "54": {
+      "doc": 3973445,
+      "label": "CONTRADICT",
+      "score": 82,
+      "sentences": [
+        1,
+        2,
+        7
+      ]
+    },
+    "659": {
+      "doc": 1215116,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        1
+      ]
+    },
+    "1020": {
+      "doc": 9433958,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        3,
+        2,
+        4
+      ]
+    },
+    "982": {
+      "doc": 2988714,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        6,
+        4
+      ]
+    },
+    "386": {
+      "doc": 16495649,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        8,
+        6
+      ]
+    },
+    "219": {
+      "doc": 21366394,
+      "label": "CONTRADICT",
+      "score": 90,
+      "sentences": [
+        2,
+        3,
+        4
+      ]
+    },
+    "544": {
+      "doc": 10559501,
+      "label": "SUPPORT",
+      "score": 10,
+      "sentences": [
+        0,
+        4
+      ]
+    },
+    "238": {
+      "doc": 4463811,
+      "label": "SUPPORT",
+      "score": 10,
+      "sentences": []
+    },
+    "1100": {
+      "doc": 21557614,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        0,
+        2
+      ]
+    },
+    "300": {
+      "doc": 16120395,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        0,
+        1
+      ]
+    },
+    "525": {
+      "doc": 13639330,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        2,
+        1
+      ]
+    },
+    "956": {
+      "doc": 12956194,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        3,
+        4
+      ]
+    },
+    "637": {
+      "doc": 31019903,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        2,
+        3
+      ]
+    },
+    "295": {
+      "doc": 20310709,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        2,
+        6,
+        4
+      ]
+    },
+    "700": {
+      "doc": 4350400,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        5,
+        4,
+        8
+      ]
+    },
+    "298": {
+      "doc": 39381118,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        0
+      ]
+    },
+    "690": {
+      "doc": 18174210,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "213": {
+      "doc": 27054878,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        5,
+        6,
+        1
+      ]
+    },
+    "72": {
+      "doc": 18895793,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "1395": {
+      "doc": 19343151,
+      "label": "CONTRADICT",
+      "score": 12,
+      "sentences": [
+        8,
+        4
+      ]
+    },
+    "781": {
+      "doc": 8246922,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        7,
+        6,
+        11
+      ]
+    },
+    "1332": {
+      "doc": 16488405,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        0,
+        4
+      ]
+    },
+    "75": {
+      "doc": 13965483,
+      "label": "SUPPORT",
+      "score": 35,
+      "sentences": [
+        1,
+        2
+      ]
+    },
+    "729": {
+      "doc": 26851674,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        1,
+        0
+      ]
+    },
+    "1014": {
+      "doc": 6277638,
+      "label": "SUPPORT",
+      "score": 20,
+      "sentences": [
+        2,
+        4
+      ]
+    },
+    "623": {
+      "doc": 25599283,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        6,
+        8
+      ]
+    },
+    "1352": {
+      "doc": 12885341,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        1
+      ]
+    },
+    "540": {
+      "doc": 17150648,
+      "label": "SUPPORT",
+      "score": 62,
+      "sentences": [
+        2,
+        5,
+        0
+      ]
+    },
+    "715": {
+      "doc": 9159495,
+      "label": "CONTRADICT",
+      "score": 15,
+      "sentences": [
+        4,
+        5
+      ]
+    },
+    "261": {
+      "doc": 46743299,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        0,
+        8,
+        7
+      ]
+    },
+    "728": {
+      "doc": 14492339,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        1
+      ]
+    },
+    "1130": {
+      "doc": 17997584,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        3,
+        4
+      ]
+    },
+    "718": {
+      "doc": 17587795,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        4,
+        3
+      ]
+    },
+    "399": {
+      "doc": 791050,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        7,
+        11,
+        0
+      ]
+    },
+    "517": {
+      "doc": 19658917,
+      "label": "CONTRADICT",
+      "score": 5,
+      "sentences": []
+    },
+    "1259": {
+      "doc": 24341590,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        13,
+        11,
+        10
+      ]
+    },
+    "922": {
+      "doc": 17077004,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        9,
+        7
+      ]
+    },
+    "1272": {
+      "doc": 17081238,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        1,
+        0,
+        4
+      ]
+    },
+    "960": {
+      "doc": 8780599,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        6,
+        8
+      ]
+    },
+    "171": {
+      "doc": 12670680,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        1,
+        4,
+        2
+      ]
+    },
+    "985": {
+      "doc": 6828370,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        2,
+        1
+      ]
+    },
+    "99": {
+      "doc": 18810195,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "338": {
+      "doc": 23349986,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        15,
+        12,
+        11
+      ]
+    },
+    "294": {
+      "doc": 10874408,
+      "label": "CONTRADICT",
+      "score": 55,
+      "sentences": [
+        4,
+        7,
+        5
+      ]
+    },
+    "1339": {
+      "doc": 15482274,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        9,
+        10
+      ]
+    },
+    "870": {
+      "doc": 43220289,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        0,
+        7,
+        9
+      ]
+    },
+    "1290": {
+      "doc": 4687948,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        7,
+        13,
+        10
+      ]
+    },
+    "1132": {
+      "doc": 2714623,
+      "label": "SUPPORT",
+      "score": 78,
+      "sentences": [
+        5,
+        3
+      ]
+    },
+    "324": {
+      "doc": 8724666,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": []
+    },
+    "936": {
+      "doc": 5483793,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        3,
+        1
+      ]
+    },
+    "1019": {
+      "doc": 1225513,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        8,
+        11,
+        5
+      ]
+    },
+    "118": {
+      "doc": 6372244,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        0,
+        4,
+        1
+      ]
+    },
+    "415": {
+      "doc": 4709641,
+      "label": "SUPPORT",
+      "score": 55,
+      "sentences": [
+        1
+      ]
+    },
+    "1089": {
+      "doc": 17628888,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        7,
+        5,
+        8
+      ]
+    },
+    "1262": {
+      "doc": 44172171,
+      "label": "SUPPORT",
+      "score": 95,
+      "sentences": [
+        4,
+        5,
+        3
+      ]
+    },
+    "793": {
+      "doc": 8551160,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        1
+      ]
+    },
+    "437": {
+      "doc": 5765455,
+      "label": "CONTRADICT",
+      "score": 72,
+      "sentences": [
+        2,
+        6,
+        1
+      ]
+    },
+    "1062": {
+      "doc": 20381484,
+      "label": "SUPPORT",
+      "score": 92,
+      "sentences": [
+        10,
+        8,
+        9
+      ]
+    },
+    "1029": {
+      "doc": 11899391,
+      "label": "SUPPORT",
+      "score": 82,
+      "sentences": [
+        6,
+        2,
+        0
+      ]
+    },
+    "185": {
+      "doc": 18340282,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        0,
+        6,
+        3
+      ]
+    },
+    "533": {
+      "doc": 12991445,
+      "label": "SUPPORT",
+      "score": 88,
+      "sentences": [
+        9,
+        11,
+        5
+      ]
+    },
+    "1088": {
+      "doc": 14863011,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        5,
+        2,
+        7
+      ]
+    },
+    "249": {
+      "doc": 1568684,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        4,
+        3
+      ]
+    },
+    "1232": {
+      "doc": 13905670,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        3,
+        4
+      ]
+    },
+    "1110": {
+      "doc": 10010651,
+      "label": "CONTRADICT",
+      "score": 35,
+      "sentences": [
+        1,
+        0
+      ]
+    },
+    "516": {
+      "doc": 29564505,
+      "label": "CONTRADICT",
+      "score": 92,
+      "sentences": [
+        13,
+        9,
+        8
+      ]
+    },
+    "619": {
+      "doc": 6673421,
+      "label": "CONTRADICT",
+      "score": 10,
+      "sentences": [
+        3,
+        6
+      ]
+    },
+    "1221": {
+      "doc": 21479575,
+      "label": "CONTRADICT",
+      "score": 20,
+      "sentences": [
+        5,
+        4
+      ]
+    },
+    "51": {
+      "doc": 45638119,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        4
+      ]
+    },
+    "142": {
+      "doc": 10582939,
+      "label": "CONTRADICT",
+      "score": 88,
+      "sentences": [
+        12,
+        8
+      ]
+    },
+    "1336": {
+      "doc": 27910499,
+      "label": "CONTRADICT",
+      "score": 78,
+      "sentences": [
+        4,
+        5
+      ]
+    }
+  }
+}

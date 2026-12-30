@@ -1,0 +1,2637 @@
+[
+  {
+    "group": "G1",
+    "round": 1,
+    "feedback_ids": [
+      863,
+      425,
+      751,
+      403,
+      1115,
+      568,
+      26,
+      43,
+      861,
+      856,
+      1004,
+      1073
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 50,
+        "limit": 1,
+        "memory": {
+          "CONTRADICT/3/strong": "reverse",
+          "SUPPORT/2/strong": "caution"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.2792642140468227,
+        "evidence": 0.09230769230769231,
+        "joint": 0.05128205128205128,
+        "false": 0.0,
+        "abstain": 0.6363636363636364,
+        "false_n": 0,
+        "abstain_n": 14,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 16,
+          "retrieval_miss": 8,
+          "abstain": 14,
+          "wrong_doc": 3,
+          "incomplete": 1,
+          "polarity": 3
+        },
+        "joint_n": 1,
+        "gold_n": 31,
+        "pred_n": 8
+      },
+      "reasons": [
+        "联合 F1 未严格提高"
+      ]
+    },
+    "trials": [
+      {
+        "name": "memory:CONTRADICT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "CONTRADICT/3/strong": "reverse"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.31868131868131866,
+          "evidence": 0.11764705882352941,
+          "joint": 0.09523809523809523,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 16,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "incomplete": 1,
+            "unsupported": 1,
+            "polarity": 3
+          },
+          "joint_n": 2,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/2/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "SUPPORT/2/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.4034188034188034,
+          "evidence": 0.09230769230769231,
+          "joint": 0.10256410256410256,
+          "false": 0.0,
+          "abstain": 0.6363636363636364,
+          "false_n": 0,
+          "abstain_n": 14,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 14,
+            "wrong_doc": 3,
+            "incomplete": 1,
+            "polarity": 2
+          },
+          "joint_n": 2,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      }
+    ],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 751,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1115,
+        "error": "polarity",
+        "signature": "CONTRADICT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 568,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 43,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 861,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 856,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 1004,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1073,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {
+        "CONTRADICT/3/strong": "reverse",
+        "SUPPORT/2/strong": "caution"
+      }
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.2792642140468227,
+      "evidence": 0.09230769230769231,
+      "joint": 0.05128205128205128,
+      "false": 0.0,
+      "abstain": 0.6363636363636364,
+      "false_n": 0,
+      "abstain_n": 14,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 16,
+        "retrieval_miss": 8,
+        "abstain": 14,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "polarity": 3
+      },
+      "joint_n": 1,
+      "gold_n": 31,
+      "pred_n": 8
+    },
+    "accepted": false,
+    "reasons": [
+      "联合 F1 未严格提高"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G1",
+    "round": 2,
+    "feedback_ids": [
+      93,
+      315,
+      241,
+      704,
+      334,
+      244,
+      469,
+      698,
+      308,
+      1261,
+      1126,
+      772
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 50,
+        "limit": 1,
+        "memory": {
+          "SUPPORT/2/strong": "restore",
+          "SUPPORT/3/strong": "caution",
+          "CONTRADICT/3/strong": "caution"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.29333333333333333,
+        "evidence": 0.11940298507462686,
+        "joint": 0.14634146341463414,
+        "false": 0.2,
+        "abstain": 0.7727272727272727,
+        "false_n": 3,
+        "abstain_n": 17,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 15,
+          "retrieval_miss": 8,
+          "abstain": 17,
+          "unsupported": 3,
+          "wrong_doc": 1,
+          "polarity": 1
+        },
+        "joint_n": 3,
+        "gold_n": 31,
+        "pred_n": 10
+      },
+      "reasons": [
+        "无依据断言增加",
+        "过度拒答比基线多于 1 条"
+      ]
+    },
+    "trials": [
+      {
+        "name": "memory:CONTRADICT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "CONTRADICT/3/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.32441471571906355,
+          "evidence": 0.09230769230769231,
+          "joint": 0.10256410256410256,
+          "false": 0.06666666666666667,
+          "abstain": 0.7272727272727273,
+          "false_n": 1,
+          "abstain_n": 16,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 16,
+            "retrieval_miss": 8,
+            "abstain": 16,
+            "wrong_doc": 1,
+            "incomplete": 1,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 2,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "联合 F1 未严格提高",
+          "过度拒答比基线多于 1 条"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/2/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "SUPPORT/2/strong": "restore"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.45959595959595956,
+          "evidence": 0.136986301369863,
+          "joint": 0.1702127659574468,
+          "false": 0.2,
+          "abstain": 0.5,
+          "false_n": 3,
+          "abstain_n": 11,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 16,
+            "retrieval_miss": 8,
+            "abstain": 11,
+            "unsupported": 3,
+            "wrong_doc": 4,
+            "incomplete": 1,
+            "polarity": 2
+          },
+          "joint_n": 4,
+          "gold_n": 31,
+          "pred_n": 16
+        },
+        "reasons": [
+          "无依据断言增加"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "SUPPORT/3/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.39059829059829054,
+          "evidence": 0.12307692307692308,
+          "joint": 0.15384615384615385,
+          "false": 0.06666666666666667,
+          "abstain": 0.7272727272727273,
+          "false_n": 1,
+          "abstain_n": 16,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 16,
+            "wrong_doc": 2,
+            "unsupported": 1,
+            "polarity": 1
+          },
+          "joint_n": 3,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "过度拒答比基线多于 1 条"
+        ]
+      }
+    ],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 93,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 315,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 241,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 704,
+        "error": "unsupported",
+        "signature": "SUPPORT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 334,
+        "error": "wrong_doc",
+        "signature": "CONTRADICT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 469,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 308,
+        "error": "polarity",
+        "signature": "SUPPORT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1261,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1126,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      },
+      {
+        "id": 772,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {
+        "SUPPORT/2/strong": "restore",
+        "SUPPORT/3/strong": "caution",
+        "CONTRADICT/3/strong": "caution"
+      }
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.29333333333333333,
+      "evidence": 0.11940298507462686,
+      "joint": 0.14634146341463414,
+      "false": 0.2,
+      "abstain": 0.7727272727272727,
+      "false_n": 3,
+      "abstain_n": 17,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 15,
+        "retrieval_miss": 8,
+        "abstain": 17,
+        "unsupported": 3,
+        "wrong_doc": 1,
+        "polarity": 1
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 10
+    },
+    "accepted": false,
+    "reasons": [
+      "无依据断言增加",
+      "过度拒答比基线多于 1 条"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G1",
+    "round": 3,
+    "feedback_ids": [
+      1053,
+      161,
+      1118,
+      1257,
+      965,
+      749,
+      591,
+      1138,
+      122,
+      203,
+      1065,
+      499
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 50,
+        "limit": 1,
+        "memory": {
+          "SUPPORT/2/strong": "reverse"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.3857142857142857,
+        "evidence": 0.11764705882352941,
+        "joint": 0.09523809523809523,
+        "false": 0.06666666666666667,
+        "abstain": 0.5909090909090909,
+        "false_n": 1,
+        "abstain_n": 13,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 16,
+          "retrieval_miss": 8,
+          "abstain": 13,
+          "wrong_doc": 3,
+          "polarity": 3,
+          "incomplete": 1,
+          "unsupported": 1
+        },
+        "joint_n": 2,
+        "gold_n": 31,
+        "pred_n": 11
+      },
+      "reasons": [
+        "联合 F1 未严格提高"
+      ]
+    },
+    "trials": [],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 965,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 749,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/weak",
+        "action": null
+      },
+      {
+        "id": 1138,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 122,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 203,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1065,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 499,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {
+        "SUPPORT/2/strong": "reverse"
+      }
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.3857142857142857,
+      "evidence": 0.11764705882352941,
+      "joint": 0.09523809523809523,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 16,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "polarity": 3,
+        "incomplete": 1,
+        "unsupported": 1
+      },
+      "joint_n": 2,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "accepted": false,
+    "reasons": [
+      "联合 F1 未严格提高"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G2",
+    "round": 1,
+    "feedback_ids": [
+      863,
+      425,
+      751,
+      403,
+      1115,
+      568,
+      26,
+      43,
+      861,
+      856,
+      1004,
+      1073
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 30,
+        "limit": 3,
+        "memory": {}
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.6035353535353535,
+        "evidence": 0.2545454545454545,
+        "joint": 0.29850746268656714,
+        "false": 0.5333333333333333,
+        "abstain": 0.0,
+        "false_n": 8,
+        "abstain_n": 0,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 17,
+          "unsupported": 8,
+          "retrieval_miss": 8,
+          "wrong_doc": 6,
+          "polarity": 6
+        },
+        "joint_n": 10,
+        "gold_n": 31,
+        "pred_n": 36
+      },
+      "reasons": [
+        "无依据断言增加"
+      ]
+    },
+    "trials": [
+      {
+        "name": "threshold",
+        "state": {
+          "threshold": 30,
+          "limit": 1,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.6035353535353535,
+          "evidence": 0.15053763440860216,
+          "joint": 0.14925373134328357,
+          "false": 0.5333333333333333,
+          "abstain": 0.0,
+          "false_n": 8,
+          "abstain_n": 0,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 12,
+            "unsupported": 8,
+            "retrieval_miss": 8,
+            "incomplete": 5,
+            "wrong_doc": 6,
+            "polarity": 6
+          },
+          "joint_n": 5,
+          "gold_n": 31,
+          "pred_n": 36
+        },
+        "reasons": [
+          "无依据断言增加"
+        ]
+      },
+      {
+        "name": "limit",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.44651483781918566,
+          "evidence": 0.2222222222222222,
+          "joint": 0.19047619047619047,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 18,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 4,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": []
+      }
+    ],
+    "choice": "limit",
+    "failures": [
+      {
+        "id": 751,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1115,
+        "error": "polarity",
+        "signature": "CONTRADICT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 568,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 43,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 861,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 856,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 1004,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1073,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "accepted": true,
+    "reasons": [],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G2",
+    "round": 2,
+    "feedback_ids": [
+      93,
+      315,
+      241,
+      704,
+      334,
+      244,
+      469,
+      698,
+      308,
+      1261,
+      1126,
+      772
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 70,
+        "limit": 3,
+        "memory": {}
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.2116294793779581,
+        "evidence": 0.09523809523809523,
+        "joint": 0.06060606060606061,
+        "false": 0.0,
+        "abstain": 0.9090909090909091,
+        "false_n": 0,
+        "abstain_n": 20,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 16,
+          "retrieval_miss": 8,
+          "abstain": 20,
+          "polarity": 1
+        },
+        "joint_n": 1,
+        "gold_n": 31,
+        "pred_n": 2
+      },
+      "reasons": [
+        "联合 F1 未严格提高",
+        "过度拒答比基线多于 1 条"
+      ]
+    },
+    "trials": [],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 93,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 315,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 241,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 704,
+        "error": "unsupported",
+        "signature": "SUPPORT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 334,
+        "error": "wrong_doc",
+        "signature": "CONTRADICT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 469,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 308,
+        "error": "polarity",
+        "signature": "SUPPORT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1261,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1126,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      },
+      {
+        "id": 772,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 70,
+      "limit": 3,
+      "memory": {}
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.2116294793779581,
+      "evidence": 0.09523809523809523,
+      "joint": 0.06060606060606061,
+      "false": 0.0,
+      "abstain": 0.9090909090909091,
+      "false_n": 0,
+      "abstain_n": 20,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 16,
+        "retrieval_miss": 8,
+        "abstain": 20,
+        "polarity": 1
+      },
+      "joint_n": 1,
+      "gold_n": 31,
+      "pred_n": 2
+    },
+    "accepted": false,
+    "reasons": [
+      "联合 F1 未严格提高",
+      "过度拒答比基线多于 1 条"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G2",
+    "round": 3,
+    "feedback_ids": [
+      1053,
+      161,
+      1118,
+      1257,
+      965,
+      749,
+      591,
+      1138,
+      122,
+      203,
+      1065,
+      499
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 40,
+        "limit": 3,
+        "memory": {}
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.4598617756512493,
+        "evidence": 0.22764227642276422,
+        "joint": 0.22641509433962265,
+        "false": 0.4,
+        "abstain": 0.36363636363636365,
+        "false_n": 6,
+        "abstain_n": 8,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 15,
+          "unsupported": 6,
+          "retrieval_miss": 8,
+          "abstain": 8,
+          "wrong_doc": 5,
+          "polarity": 3
+        },
+        "joint_n": 6,
+        "gold_n": 31,
+        "pred_n": 22
+      },
+      "reasons": [
+        "无依据断言增加"
+      ]
+    },
+    "trials": [],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 965,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 749,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/weak",
+        "action": null
+      },
+      {
+        "id": 1138,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 122,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 203,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1065,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 499,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 40,
+      "limit": 3,
+      "memory": {}
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.4598617756512493,
+      "evidence": 0.22764227642276422,
+      "joint": 0.22641509433962265,
+      "false": 0.4,
+      "abstain": 0.36363636363636365,
+      "false_n": 6,
+      "abstain_n": 8,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 15,
+        "unsupported": 6,
+        "retrieval_miss": 8,
+        "abstain": 8,
+        "wrong_doc": 5,
+        "polarity": 3
+      },
+      "joint_n": 6,
+      "gold_n": 31,
+      "pred_n": 22
+    },
+    "accepted": false,
+    "reasons": [
+      "无依据断言增加"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G3",
+    "round": 1,
+    "feedback_ids": [
+      863,
+      425,
+      751,
+      403,
+      1115,
+      568,
+      26,
+      43,
+      861,
+      856,
+      1004,
+      1073
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 40,
+        "limit": 3,
+        "memory": {
+          "CONTRADICT/3/strong": "reverse",
+          "SUPPORT/2/strong": "caution"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.3108178053830228,
+        "evidence": 0.20202020202020202,
+        "joint": 0.13333333333333333,
+        "false": 0.2,
+        "abstain": 0.5,
+        "false_n": 3,
+        "abstain_n": 11,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 15,
+          "unsupported": 3,
+          "retrieval_miss": 8,
+          "abstain": 11,
+          "wrong_doc": 4,
+          "polarity": 4
+        },
+        "joint_n": 3,
+        "gold_n": 31,
+        "pred_n": 14
+      },
+      "reasons": [
+        "无依据断言增加",
+        "联合 F1 未严格提高"
+      ]
+    },
+    "trials": [
+      {
+        "name": "threshold",
+        "state": {
+          "threshold": 40,
+          "limit": 1,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.4598617756512493,
+          "evidence": 0.17721518987341772,
+          "joint": 0.18867924528301888,
+          "false": 0.4,
+          "abstain": 0.36363636363636365,
+          "false_n": 6,
+          "abstain_n": 8,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 14,
+            "unsupported": 6,
+            "retrieval_miss": 8,
+            "abstain": 8,
+            "wrong_doc": 5,
+            "incomplete": 1,
+            "polarity": 3
+          },
+          "joint_n": 5,
+          "gold_n": 31,
+          "pred_n": 22
+        },
+        "reasons": [
+          "无依据断言增加"
+        ]
+      },
+      {
+        "name": "limit",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.44651483781918566,
+          "evidence": 0.2222222222222222,
+          "joint": 0.19047619047619047,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 18,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 4,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": []
+      },
+      {
+        "name": "memory:CONTRADICT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "CONTRADICT/3/strong": "reverse"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.31868131868131866,
+          "evidence": 0.11764705882352941,
+          "joint": 0.09523809523809523,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 16,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "incomplete": 1,
+            "unsupported": 1,
+            "polarity": 3
+          },
+          "joint_n": 2,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/2/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {
+            "SUPPORT/2/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.4034188034188034,
+          "evidence": 0.09230769230769231,
+          "joint": 0.10256410256410256,
+          "false": 0.0,
+          "abstain": 0.6363636363636364,
+          "false_n": 0,
+          "abstain_n": 14,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 14,
+            "wrong_doc": 3,
+            "incomplete": 1,
+            "polarity": 2
+          },
+          "joint_n": 2,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      }
+    ],
+    "choice": "limit",
+    "failures": [
+      {
+        "id": 751,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1115,
+        "error": "polarity",
+        "signature": "CONTRADICT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 568,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 43,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 861,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 856,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 1004,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1073,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 1,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "accepted": true,
+    "reasons": [],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G3",
+    "round": 2,
+    "feedback_ids": [
+      93,
+      315,
+      241,
+      704,
+      334,
+      244,
+      469,
+      698,
+      308,
+      1261,
+      1126,
+      772
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 80,
+        "limit": 1,
+        "memory": {
+          "SUPPORT/2/strong": "restore",
+          "SUPPORT/3/strong": "caution",
+          "CONTRADICT/3/strong": "caution"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.16666666666666666,
+        "evidence": 0.0,
+        "joint": 0.0,
+        "false": 0.0,
+        "abstain": 1.0,
+        "false_n": 0,
+        "abstain_n": 22,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 15,
+          "retrieval_miss": 8,
+          "abstain": 22
+        },
+        "joint_n": 0,
+        "gold_n": 31,
+        "pred_n": 0
+      },
+      "reasons": [
+        "联合 F1 未严格提高",
+        "过度拒答比基线多于 1 条"
+      ]
+    },
+    "trials": [
+      {
+        "name": "threshold",
+        "state": {
+          "threshold": 80,
+          "limit": 3,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.16666666666666666,
+          "evidence": 0.0,
+          "joint": 0.0,
+          "false": 0.0,
+          "abstain": 1.0,
+          "false_n": 0,
+          "abstain_n": 22,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 15,
+            "retrieval_miss": 8,
+            "abstain": 22
+          },
+          "joint_n": 0,
+          "gold_n": 31,
+          "pred_n": 0
+        },
+        "reasons": [
+          "联合 F1 未严格提高",
+          "过度拒答比基线多于 1 条"
+        ]
+      },
+      {
+        "name": "limit",
+        "state": {
+          "threshold": 50,
+          "limit": 1,
+          "memory": {}
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.44651483781918566,
+          "evidence": 0.11764705882352941,
+          "joint": 0.14285714285714285,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "incomplete": 1,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 3,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      },
+      {
+        "name": "memory:CONTRADICT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {
+            "CONTRADICT/3/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.32441471571906355,
+          "evidence": 0.2222222222222222,
+          "joint": 0.15384615384615385,
+          "false": 0.06666666666666667,
+          "abstain": 0.7272727272727273,
+          "false_n": 1,
+          "abstain_n": 16,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 16,
+            "wrong_doc": 1,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 3,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "联合 F1 未严格提高",
+          "过度拒答比基线多于 1 条"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/2/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {
+            "SUPPORT/2/strong": "restore"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.45959595959595956,
+          "evidence": 0.20952380952380953,
+          "joint": 0.2127659574468085,
+          "false": 0.2,
+          "abstain": 0.5,
+          "false_n": 3,
+          "abstain_n": 11,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 11,
+            "unsupported": 3,
+            "wrong_doc": 4,
+            "polarity": 2
+          },
+          "joint_n": 5,
+          "gold_n": 31,
+          "pred_n": 16
+        },
+        "reasons": [
+          "无依据断言增加"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/3/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {
+            "SUPPORT/3/strong": "caution"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.39059829059829054,
+          "evidence": 0.1728395061728395,
+          "joint": 0.15384615384615385,
+          "false": 0.06666666666666667,
+          "abstain": 0.7272727272727273,
+          "false_n": 1,
+          "abstain_n": 16,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 16,
+            "wrong_doc": 2,
+            "unsupported": 1,
+            "polarity": 1
+          },
+          "joint_n": 3,
+          "gold_n": 31,
+          "pred_n": 8
+        },
+        "reasons": [
+          "联合 F1 未严格提高",
+          "过度拒答比基线多于 1 条"
+        ]
+      }
+    ],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 93,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 315,
+        "error": "unsupported",
+        "signature": "SUPPORT/2/strong",
+        "action": "caution"
+      },
+      {
+        "id": 241,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 704,
+        "error": "unsupported",
+        "signature": "SUPPORT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 334,
+        "error": "wrong_doc",
+        "signature": "CONTRADICT/3/strong",
+        "action": "caution"
+      },
+      {
+        "id": 469,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 308,
+        "error": "polarity",
+        "signature": "SUPPORT/3/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1261,
+        "error": "abstain",
+        "signature": "SUPPORT/1/weak",
+        "action": "restore"
+      },
+      {
+        "id": 1126,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      },
+      {
+        "id": 772,
+        "error": "abstain",
+        "signature": "SUPPORT/2/strong",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 80,
+      "limit": 1,
+      "memory": {
+        "SUPPORT/2/strong": "restore",
+        "SUPPORT/3/strong": "caution",
+        "CONTRADICT/3/strong": "caution"
+      }
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.16666666666666666,
+      "evidence": 0.0,
+      "joint": 0.0,
+      "false": 0.0,
+      "abstain": 1.0,
+      "false_n": 0,
+      "abstain_n": 22,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 15,
+        "retrieval_miss": 8,
+        "abstain": 22
+      },
+      "joint_n": 0,
+      "gold_n": 31,
+      "pred_n": 0
+    },
+    "accepted": false,
+    "reasons": [
+      "联合 F1 未严格提高",
+      "过度拒答比基线多于 1 条"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  },
+  {
+    "group": "G3",
+    "round": 3,
+    "feedback_ids": [
+      1053,
+      161,
+      1118,
+      1257,
+      965,
+      749,
+      591,
+      1138,
+      122,
+      203,
+      1065,
+      499
+    ],
+    "bundle": {
+      "state": {
+        "threshold": 50,
+        "limit": 3,
+        "memory": {
+          "SUPPORT/2/strong": "reverse",
+          "CONTRADICT/2/weak": "restore"
+        }
+      },
+      "gate": {
+        "n": 45,
+        "macro": 0.3857142857142857,
+        "evidence": 0.2222222222222222,
+        "joint": 0.14285714285714285,
+        "false": 0.06666666666666667,
+        "abstain": 0.5909090909090909,
+        "false_n": 1,
+        "abstain_n": 13,
+        "nei_n": 15,
+        "available_n": 22,
+        "errors": {
+          "correct": 17,
+          "retrieval_miss": 8,
+          "abstain": 13,
+          "wrong_doc": 3,
+          "polarity": 3,
+          "unsupported": 1
+        },
+        "joint_n": 3,
+        "gold_n": 31,
+        "pred_n": 11
+      },
+      "reasons": [
+        "联合 F1 未严格提高"
+      ]
+    },
+    "trials": [
+      {
+        "name": "memory:CONTRADICT/2/weak",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {
+            "CONTRADICT/2/weak": "restore"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.44651483781918566,
+          "evidence": 0.2222222222222222,
+          "joint": 0.19047619047619047,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 18,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "unsupported": 1,
+            "polarity": 2
+          },
+          "joint_n": 4,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      },
+      {
+        "name": "memory:SUPPORT/2/strong",
+        "state": {
+          "threshold": 50,
+          "limit": 3,
+          "memory": {
+            "SUPPORT/2/strong": "reverse"
+          }
+        },
+        "gate": {
+          "n": 45,
+          "macro": 0.3857142857142857,
+          "evidence": 0.2222222222222222,
+          "joint": 0.14285714285714285,
+          "false": 0.06666666666666667,
+          "abstain": 0.5909090909090909,
+          "false_n": 1,
+          "abstain_n": 13,
+          "nei_n": 15,
+          "available_n": 22,
+          "errors": {
+            "correct": 17,
+            "retrieval_miss": 8,
+            "abstain": 13,
+            "wrong_doc": 3,
+            "polarity": 3,
+            "unsupported": 1
+          },
+          "joint_n": 3,
+          "gold_n": 31,
+          "pred_n": 11
+        },
+        "reasons": [
+          "联合 F1 未严格提高"
+        ]
+      }
+    ],
+    "choice": "rollback",
+    "failures": [
+      {
+        "id": 965,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/4/strong",
+        "action": null
+      },
+      {
+        "id": 749,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/weak",
+        "action": null
+      },
+      {
+        "id": 1138,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/2/strong",
+        "action": null
+      },
+      {
+        "id": 122,
+        "error": "retrieval_miss",
+        "signature": "SUPPORT/1/weak",
+        "action": null
+      },
+      {
+        "id": 203,
+        "error": "polarity",
+        "signature": "SUPPORT/2/strong",
+        "action": "reverse"
+      },
+      {
+        "id": 1065,
+        "error": "abstain",
+        "signature": "SUPPORT/2/weak",
+        "action": "restore"
+      },
+      {
+        "id": 499,
+        "error": "abstain",
+        "signature": "CONTRADICT/2/weak",
+        "action": "restore"
+      }
+    ],
+    "before": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "proposal": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {
+        "SUPPORT/2/strong": "reverse",
+        "CONTRADICT/2/weak": "restore"
+      }
+    },
+    "after": {
+      "threshold": 50,
+      "limit": 3,
+      "memory": {}
+    },
+    "baseline": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.11764705882352941,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "incomplete": 1,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "previous": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "gate": {
+      "n": 45,
+      "macro": 0.3857142857142857,
+      "evidence": 0.2222222222222222,
+      "joint": 0.14285714285714285,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 17,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "polarity": 3,
+        "unsupported": 1
+      },
+      "joint_n": 3,
+      "gold_n": 31,
+      "pred_n": 11
+    },
+    "accepted": false,
+    "reasons": [
+      "联合 F1 未严格提高"
+    ],
+    "retained": {
+      "n": 45,
+      "macro": 0.44651483781918566,
+      "evidence": 0.2222222222222222,
+      "joint": 0.19047619047619047,
+      "false": 0.06666666666666667,
+      "abstain": 0.5909090909090909,
+      "false_n": 1,
+      "abstain_n": 13,
+      "nei_n": 15,
+      "available_n": 22,
+      "errors": {
+        "correct": 18,
+        "retrieval_miss": 8,
+        "abstain": 13,
+        "wrong_doc": 3,
+        "unsupported": 1,
+        "polarity": 2
+      },
+      "joint_n": 4,
+      "gold_n": 31,
+      "pred_n": 11
+    }
+  }
+]
